@@ -443,7 +443,7 @@ function show(){
 function open(l,i,k){stopTour();list=l;cur=i;kind=k;show();dlg.showModal();$('dClose').focus()}
 /* tour */
 let tour=false,tt=null,playing=false;const TDUR=6000;
-const tourList=[...designs,...photos,...story];
+const tourList=[...designs.map(d=>({...d,d:d.msg})),...photos,...story];
 function arm(){clearTimeout(tt);const pr=$('tprog');pr.style.transition='none';pr.style.width='0';if(!playing)return;void pr.offsetWidth;pr.style.transition=`width ${TDUR}ms linear`;pr.style.width='100%';tt=setTimeout(()=>{cur=(cur+1)%list.length;show();arm()},TDUR)}
 function startTour(){list=tourList;cur=0;kind='i';tour=true;playing=true;$('tbar').hidden=false;$('tPause').hidden=false;$('tPause').textContent='إيقاف مؤقت';show();dlg.showModal();$('tPause').focus();arm()}
 function stopTour(){tour=false;playing=false;clearTimeout(tt);$('tbar').hidden=true;$('tPause').hidden=true}
