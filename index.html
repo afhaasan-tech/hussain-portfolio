@@ -23,6 +23,7 @@
 --fs:19px}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
 html{scroll-behavior:smooth;scroll-padding-top:96px;font-size:var(--fs)}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
 body{margin:0;background:var(--bg);color:var(--ink);font:1rem/1.7 "Readex Pro",Tahoma,"Segoe UI",Arial,sans-serif;overflow-x:clip}
@@ -393,7 +394,7 @@ function show(){
 }
 function open(l,i,k){list=l;cur=i;kind=k;show();dlg.showModal();$('dClose').focus()}
 function close(){dlg.close()}
-dlg.addEventListener('close',()=>{stage.innerHTML=''});
+dlg.addEventListener('close',()=>{if(!dlg.open)stage.innerHTML=''});
 function step(n){cur=(cur+n+list.length)%list.length;show()}
 $('dClose').addEventListener('click',close);
 $('dPrev').addEventListener('click',()=>step(-1));
