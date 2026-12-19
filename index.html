@@ -51,21 +51,45 @@ nav a:hover,nav a.on{background:#fff;color:var(--sea)}
 nav svg{width:24px;height:24px;flex:none}
 
 /* hero */
-.hero{background:var(--sea);color:#fff;position:relative;overflow:hidden}
-.hero .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:40px;align-items:center;padding-block:48px 56px}
-.hero .star-bg{position:absolute;inset:0;opacity:.09;pointer-events:none}
-.hero h1{font-size:clamp(40px,7vw,68px);line-height:1.05;margin:8px 0 18px}
-.hero p{font-size:1.1rem;color:#d7e8f3;margin:0 0 28px;max-width:34ch}
-.who{display:inline-block;background:#ffffff1c;padding:6px 14px;border-radius:99px;font-size:.9rem}
+.hero{position:relative;overflow:hidden;color:#fff;background:#071a2b;min-height:min(92vh,860px);display:flex;align-items:center}
+.hbg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 38%;animation:kb 28s ease-in-out infinite alternate}
+@keyframes kb{from{transform:scale(1.04)}to{transform:scale(1.14) translateX(-2%)}}
+.hshade{position:absolute;inset:0;background:linear-gradient(270deg,#061727f2 0%,#061727d9 38%,#0617278c 62%,#06172733 100%),linear-gradient(0deg,#061727cc,transparent 40%)}
+.emblem{position:absolute;width:min(46vw,520px);left:-6vw;top:50%;margin-top:calc(min(46vw,520px)/-2);opacity:.12;animation:spin 90s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.hero .wrap{position:relative;width:100%;padding-block:64px 80px}
+.hin{max-width:620px}
+.hero h1{font-size:clamp(46px,8vw,92px);line-height:1.02;margin:14px 0 20px;letter-spacing:0;text-shadow:0 4px 30px #0008}
+.hero p{font-size:1.12rem;color:#e3eef6;margin:0 0 22px;max-width:36ch}
+.who{display:inline-block;background:#ffffff1f;border:1px solid #ffffff33;padding:6px 16px;border-radius:99px;font-size:.88rem;backdrop-filter:blur(6px)}
+.prof{font-size:1rem!important;color:#bfe9e5!important;border-inline-start:3px solid #3cc1b9;padding-inline-start:12px}
+.tourbtn{display:inline-flex;align-items:center;gap:14px;border:0;cursor:pointer;background:#3cc1b9;color:#04222b;font:700 1.15rem "Readex Pro",sans-serif;padding:12px 26px 12px 14px;border-radius:99px;min-height:64px;box-shadow:0 10px 40px #3cc1b966;transition:transform .15s}
+.tourbtn:hover{transform:scale(1.04)}
+.tourbtn span{width:44px;height:44px;border-radius:50%;background:#04222b;display:grid;place-items:center}
+.tourbtn svg{width:20px;height:20px;fill:#3cc1b9;margin-right:-3px}
+.tourhint{display:block;color:#bcd2e0;font-size:.85rem;margin:10px 4px 28px}
 .go{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;max-width:520px}
-.go a{display:flex;align-items:center;gap:12px;background:#fff;color:var(--sea);text-decoration:none;font-weight:700;padding:16px;border-radius:18px;min-height:72px;font-size:1rem;transition:transform .15s}
-.go a:hover{transform:translateY(-3px)}
-.go span.ic{width:44px;height:44px;border-radius:12px;display:grid;place-items:center;flex:none;color:#fff}
-.go svg{width:26px;height:26px}
-.hero figure{margin:0;position:relative}
-.hero figure img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 40%;border-radius:28px;box-shadow:0 24px 60px #0006}
-.hero figcaption{position:absolute;bottom:14px;right:14px;left:14px;background:#071a2bcc;padding:10px 14px;border-radius:14px;font-size:.85rem}
-
+.go a{display:flex;align-items:center;gap:12px;background:#ffffffeb;color:#0a2d47;text-decoration:none;font-weight:700;padding:14px;border-radius:18px;min-height:68px;font-size:1rem;transition:transform .15s,background .15s}
+.go a:hover{transform:translateY(-3px);background:#fff}
+.go span.ic{width:42px;height:42px;border-radius:12px;display:grid;place-items:center;flex:none;color:#fff}
+.go svg{width:24px;height:24px}
+.hcred{position:absolute;bottom:14px;left:20px;font-size:.75rem;color:#ffffffb3}
+/* stats */
+.stats{background:var(--sea);color:#fff;border-top:1px solid #ffffff1f}
+.stats .wrap{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;padding-block:26px}
+.stats div div,.stats .wrap>div{text-align:center;padding:6px 10px;border-inline-start:1px solid #ffffff26}
+.stats .wrap>div:first-child{border:0}
+.stats b{display:block;font-size:clamp(34px,5vw,52px);line-height:1.1;color:#7fe0d9}
+.stats span{font-size:.9rem;color:#d7e8f3}
+@media(max-width:700px){.stats .wrap{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:18px}.stats .wrap>div:nth-child(3){border:0}}
+/* reveal */
+.rv{opacity:0;transform:translateY(28px);transition:opacity .7s ease,transform .7s ease}
+.rv.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){.rv{opacity:1;transform:none}.hbg,.emblem{animation:none}}
+/* tour */
+.tbar{position:absolute;top:0;right:0;left:0;height:5px;background:#ffffff22}
+.tbar i{display:block;height:100%;width:0;background:#3cc1b9}
+.tpause{position:absolute;top:14px;left:86px;z-index:2;border:0;border-radius:99px;height:60px;padding:0 22px;background:#3cc1b9;color:#04222b;font:700 1rem "Readex Pro",sans-serif;cursor:pointer;box-shadow:0 6px 20px #0008}
 /* sections */
 section.s{padding:72px 0;border-bottom:1px solid var(--line)}
 section.s:nth-of-type(even){background:var(--tile)}
@@ -164,14 +188,15 @@ dialog::backdrop{background:#000c}
 .dlabel{position:absolute;top:24px;right:20px;font-size:.9rem;background:#fff2;padding:6px 12px;border-radius:99px}
 
 @media(max-width:860px){
- .hero .wrap{grid-template-columns:minmax(0,1fr);padding-block:28px 40px;gap:24px}
- .hero figure{order:-1}
- .hero figure img{aspect-ratio:16/11;object-position:50% 35%}
+ .hero{min-height:auto}
+ .hshade{background:linear-gradient(0deg,#061727f5 0%,#061727e0 55%,#06172766 100%)}
+ .hero .wrap{padding-block:120px 56px}
+ .emblem{width:70vw;left:-20vw;top:30%;margin-top:0}
+ .tpause{left:84px;height:56px;padding:0 16px}
  .ai{grid-template-columns:minmax(0,1fr)}
  .stage{padding:70px 8px 8px}
  .nv{top:auto;bottom:70px;transform:none}
  .logo span{font-size:.95rem}
- .hero figcaption{font-size:.72rem;padding:6px 10px;bottom:10px;right:10px;left:10px}
 }
 @media(max-width:420px){.go{grid-template-columns:minmax(0,1fr)}}
 </style>
@@ -218,12 +243,17 @@ dialog::backdrop{background:#000c}
 
 <main id="main">
 <div class="hero" id="top">
- <svg class="star-bg" aria-hidden="true" width="100%" height="100%"><rect width="100%" height="100%" fill="url(#stars)"/></svg>
+ <img class="hbg" src="img/p-opera.jpg" alt="" aria-hidden="true">
+ <div class="hshade"></div>
+ <svg class="emblem" aria-hidden="true" viewBox="0 0 100 100"><use href="#star" color="#ffffff"/></svg>
  <div class="wrap">
-  <div>
-   <span class="who">معرض أعمال · المشروع النهائي</span>
-   <h1>الكويت بعدسة حسين</h1>
-   <p>أهلاً بك! أنا حسين عادل الحسن. هنا تجد ما صنعته هذا الفصل: تصاميم، صور، فيديوهات، وأعمال بالذكاء الاصطناعي. اضغط على أي زر لتبدأ.</p>
+  <div class="hin">
+   <span class="who">معرض أعمال · المشروع النهائي 2026</span>
+   <h1>الكويت<br>بعدسة حسين</h1>
+   <p>أهلاً بك! أنا حسين عادل الحسن. هنا تجد ما صنعته هذا الفصل: تصاميم، صور، فيديوهات، وفيلم بالذكاء الاصطناعي.</p>
+   <p class="prof" id="prof" hidden></p>
+   <button class="tourbtn" type="button" id="tourBtn"><span><svg aria-hidden="true"><use href="#i-play"/></svg></span>ابدأ جولة في المعرض</button>
+   <small class="tourhint">جولة تلقائية تعرض لك كل الأعمال واحداً تلو الآخر، فقط شاهد.</small>
    <div class="go">
     <a href="#design"><span class="ic c1"><svg aria-hidden="true"><use href="#i-design"/></svg></span>التصميم</a>
     <a href="#photo"><span class="ic c2"><svg aria-hidden="true"><use href="#i-photo"/></svg></span>التصوير</a>
@@ -231,10 +261,16 @@ dialog::backdrop{background:#000c}
     <a href="#ai"><span class="ic c4"><svg aria-hidden="true"><use href="#i-ai"/></svg></span>الذكاء الاصطناعي</a>
    </div>
   </div>
-  <figure>
-   <img src="img/p-opera.jpg" alt="واجهة مركز الشيخ جابر الأحمد الثقافي بنقوش النجمة الثمانية وانعكاسها على الماء" width="900" height="1600">
-   <figcaption>من تصويري: مركز الشيخ جابر الأحمد الثقافي. نقشة النجمة في هذا المبنى هي رمز موقعي.</figcaption>
-  </figure>
+ </div>
+ <span class="hcred">الصورة من تصويري: مركز الشيخ جابر الأحمد الثقافي</span>
+</div>
+
+<div class="stats" aria-label="أعمال الفصل بالأرقام">
+ <div class="wrap">
+  <div><b data-n="3">3</b><span>تصاميم في Canva</span></div>
+  <div><b data-n="11">11</b><span>صورة فوتوغرافية</span></div>
+  <div><b data-n="3">3</b><span>فيديوهات قصيرة</span></div>
+  <div><b data-n="4">4</b><span>ساعات لصنع فيلم بالذكاء الاصطناعي</span></div>
  </div>
 </div>
 
@@ -309,6 +345,7 @@ dialog::backdrop{background:#000c}
   <svg aria-hidden="true" width="40" height="40" style="color:#3cc1b9;margin:0 auto 10px;display:block"><use href="#star"/></svg>
   <b>حسين عادل الحسن</b>
   <p style="margin:6px 0 0">معرض أعمال المشروع النهائي · 2026</p>
+  <p id="footProf" hidden style="margin:4px 0 0;color:#bfe9e5"></p>
   <p style="margin:4px 0 0;font-size:.85rem;opacity:.85">جميع الأعمال من إنتاجي. صُمّم الموقع بمساعدة Claude.</p>
   <a class="top" href="#top"><svg aria-hidden="true" width="22" height="22"><use href="#i-up"/></svg>العودة للأعلى</a>
  </div>
@@ -316,7 +353,9 @@ dialog::backdrop{background:#000c}
 
 <dialog id="dlg" aria-label="عرض العمل">
  <div class="dlg">
+  <div class="tbar" id="tbar" hidden><i id="tprog"></i></div>
   <span class="dlabel" id="dcount"></span>
+  <button class="tpause" type="button" id="tPause" hidden>إيقاف مؤقت</button>
   <button class="x" type="button" id="dClose" aria-label="إغلاق"><svg><use href="#i-x"/></svg></button>
   <button class="nv prev" type="button" id="dPrev" aria-label="السابق"><svg><use href="#i-right"/></svg></button>
   <button class="nv next" type="button" id="dNext" aria-label="التالي"><svg><use href="#i-left"/></svg></button>
@@ -360,6 +399,8 @@ const steps=[
  {k:'#6b4bb0',t:'الذكاء الاصطناعي',d:'تعلمت كتابة وصف دقيق للأداة، ومقارنة النتائج، واختيار الأفضل وتحسينه.'}
 ];
 const $=i=>document.getElementById(i);
+/* اسم الدكتور/ة والمقرر: يظهر في الواجهة وأسفل الموقع عند تعبئته */
+const TEACHER='',COURSE='';
 let framed=false;try{framed=window.self!==window.top}catch(e){framed=true}
 const zoomHint='<span class="hint"><svg><use href="#i-zoom"/></svg>تكبير</span>';
 
@@ -399,10 +440,18 @@ function show(){
  cnt.textContent=many?`${cur+1} من ${list.length}`:'';
  cnt.hidden=!many;
 }
-function open(l,i,k){list=l;cur=i;kind=k;show();dlg.showModal();$('dClose').focus()}
+function open(l,i,k){stopTour();list=l;cur=i;kind=k;show();dlg.showModal();$('dClose').focus()}
+/* tour */
+let tour=false,tt=null,playing=false;const TDUR=6000;
+const tourList=[...designs,...photos,...story];
+function arm(){clearTimeout(tt);const pr=$('tprog');pr.style.transition='none';pr.style.width='0';if(!playing)return;void pr.offsetWidth;pr.style.transition=`width ${TDUR}ms linear`;pr.style.width='100%';tt=setTimeout(()=>{cur=(cur+1)%list.length;show();arm()},TDUR)}
+function startTour(){list=tourList;cur=0;kind='i';tour=true;playing=true;$('tbar').hidden=false;$('tPause').hidden=false;$('tPause').textContent='إيقاف مؤقت';show();dlg.showModal();$('tPause').focus();arm()}
+function stopTour(){tour=false;playing=false;clearTimeout(tt);$('tbar').hidden=true;$('tPause').hidden=true}
+$('tourBtn').addEventListener('click',startTour);
+$('tPause').addEventListener('click',()=>{playing=!playing;$('tPause').textContent=playing?'إيقاف مؤقت':'تشغيل';arm()});
 function close(){dlg.close()}
-dlg.addEventListener('close',()=>{if(!dlg.open)stage.innerHTML=''});
-function step(n){cur=(cur+n+list.length)%list.length;show()}
+dlg.addEventListener('close',()=>{if(!dlg.open){stage.innerHTML='';stopTour()}});
+function step(n){cur=(cur+n+list.length)%list.length;show();if(tour)arm()}
 $('dClose').addEventListener('click',close);
 $('dPrev').addEventListener('click',()=>step(-1));
 $('dNext').addEventListener('click',()=>step(1));
@@ -417,6 +466,11 @@ document.addEventListener('click',e=>{
  if(v){const i=+v.dataset.v;i===3?open([videos[3]],0,'v'):open(videos.slice(0,3),i,'v')}
 });
 
+/* teacher */
+if(TEACHER){const t='تحت إشراف: '+TEACHER+(COURSE?' · '+COURSE:'');$('prof').textContent=t;$('prof').hidden=false;$('footProf').textContent=t;$('footProf').hidden=false}
+/* reveal */
+const rvs=document.querySelectorAll('.card,.step,.vid,.head,.lead,.story>h3,.ai>div');
+if('IntersectionObserver' in window&&!matchMedia('(prefers-reduced-motion: reduce)').matches){rvs.forEach(e=>e.classList.add('rv'));const ro=new IntersectionObserver(es=>es.forEach(en=>{if(en.isIntersecting){en.target.classList.add('in');ro.unobserve(en.target)}}),{rootMargin:'0px 0px -8% 0px'});rvs.forEach(e=>ro.observe(e))}
 /* highlight nav */
 const links=[...document.querySelectorAll('nav a')];
 const obs=new IntersectionObserver(es=>{es.forEach(en=>{if(en.isIntersecting)links.forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+en.target.id))})},{rootMargin:'-45% 0px -50% 0px'});
