@@ -102,7 +102,7 @@ p{margin:0}
 @keyframes spin{to{transform:rotate(360deg)}}
 .portrait{position:relative;width:100%;-webkit-mask-image:linear-gradient(180deg,#000 72%,transparent 99%);mask-image:linear-gradient(180deg,#000 72%,transparent 99%);filter:drop-shadow(0 30px 60px rgba(0,0,0,.55))}
 .portrait img{width:100%;animation:rise 1.4s var(--ease) both}
-@keyframes rise{from{opacity:0;transform:translateY(40px) scale(.98)}}
+@keyframes rise{from{transform:translateY(40px) scale(.98)}}
 .light{position:absolute;inset:0;z-index:2;pointer-events:none;background:linear-gradient(115deg,transparent 40%,rgba(255,236,200,.12) 50%,transparent 60%);mix-blend-mode:screen}
 .sig{position:absolute;bottom:13%;inset-inline-end:-2%;z-index:3;background:rgba(13,15,21,.72);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border:1px solid var(--line-d);border-radius:14px;padding:.6rem .9rem;font-size:.8rem;line-height:1.5}
 .sig b{display:block;color:var(--sand2);font-weight:500}
@@ -819,7 +819,7 @@ function render(){
  var lab=$('vLabel');lab.textContent='';
  if(S.dir){var bb=document.createElement('b');bb.textContent='المعرض السينمائي';lab.appendChild(bb);if(c)lab.appendChild(document.createTextNode(' · '+c.t))}
  else if(c)lab.textContent=c.t;
- $('vPrev').disabled=S.i===0;$('vNext').disabled=S.i===S.list.length-1;
+ $('vPrev').disabled=S.i===0;$('vNext').disabled=S.i===S.list.length-1;$('vPrev').hidden=$('vNext').hidden=S.list.length<2;
  var cap=$('vCap');cap.hidden=!(it.type==='img'||it.type==='video');
  $('vKick').textContent=it.k||'';$('vTitle').textContent=it.t||'المعرض السينمائي';$('vText').textContent=it.d||'';
  if(it.type==='img'){stage.appendChild(imgEl(it.img,it.t))}
