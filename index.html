@@ -1,481 +1,254 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="ar" dir="rtl">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>الكويت بعدسة حسين</title>
-<meta name="claude:search" content="معرض أعمال إبداعية لطالب، باللغة العربية. يضم أربعة أقسام: تصميم جرافيك بكانفا، تصوير فوتوغرافي، فيديو، وأعمال بالذكاء الاصطناعي. صفحة واحدة بأزرار كبيرة وصور تُكبَّر باللمس، بألوان أزرق البحر والفيروزي ونقشة النجمة الثمانية. يشبه ملف الأعمال (Portfolio) الشخصي.">
-<meta name="description" content="معرض أعمال حسين عادل الحسن: تصميم، تصوير، فيديو، وذكاء اصطناعي.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Readex+Pro:wght@400;500;700&display=swap" rel="stylesheet">
-<style>
-:root{color-scheme:light dark;
---bg:light-dark(#ffffff,#071a2b);
---ink:light-dark(#0b2236,#eef5fb);
---soft:light-dark(#4a5d70,#a9bccd);
---sea:light-dark(#0a4f7a,#0f3e60);
---sea-ink:#ffffff;
---tile:light-dark(#e8f4f6,#0d2a40);
---teal:light-dark(#11807b,#3cc1b9);
---red:light-dark(#c8382a,#ff6b5a);
---line:light-dark(#d5e3ea,#1d3d56);
---fs:19px}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
-*{box-sizing:border-box;min-width:0}
-[hidden]{display:none!important}
-html{scroll-behavior:smooth;scroll-padding-top:96px;font-size:var(--fs)}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
-body{margin:0;background:var(--bg);color:var(--ink);font:1rem/1.7 "Readex Pro",Tahoma,"Segoe UI",Arial,sans-serif;overflow-x:clip}
-img{max-width:100%;height:auto;display:block}
-a{color:inherit}
-h1,h2,h3{line-height:1.2;margin:0}
-.wrap{max-width:1240px;margin:0 auto;padding:0 20px}
-:focus-visible{outline:4px solid var(--red);outline-offset:3px;border-radius:10px}
-.skip{position:absolute;right:-999px;top:8px;background:var(--red);color:#fff;padding:12px 18px;border-radius:12px;z-index:99}
-.skip:focus{right:12px}
-
-/* header */
-header{position:sticky;top:0;z-index:20;background:var(--sea);color:var(--sea-ink);box-shadow:0 2px 14px #0003}
-.bar{display:flex;align-items:center;gap:12px;padding:10px 20px;max-width:1240px;margin:0 auto}
-.logo{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:700;font-size:1.05rem;flex:1}
-.logo svg{width:38px;height:38px;flex:none}
-.sz{display:flex;gap:6px}
-.sz button{width:48px;height:48px;border-radius:12px;border:2px solid #ffffff66;background:transparent;color:#fff;font:700 18px "Readex Pro",sans-serif;cursor:pointer}
-.sz button:hover{background:#ffffff22}
-nav{background:var(--sea);border-top:1px solid #ffffff22}
-nav ul{list-style:none;margin:0 auto;padding:8px 20px 10px;display:flex;gap:8px;max-width:1240px;overflow-x:auto}
-nav li{flex:none}
-nav a{display:flex;align-items:center;gap:8px;white-space:nowrap;text-decoration:none;color:#fff;font-weight:500;padding:10px 16px;min-height:52px;border-radius:14px;background:#ffffff14;font-size:.95rem}
-nav a:hover,nav a.on{background:#fff;color:var(--sea)}
-nav svg{width:24px;height:24px;flex:none}
-
-/* hero */
-.hero{position:relative;overflow:hidden;color:#fff;background:#071a2b;min-height:min(92vh,860px);display:flex;align-items:center}
-.hbg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 38%;animation:kb 28s ease-in-out infinite alternate}
-@keyframes kb{from{transform:scale(1.04)}to{transform:scale(1.14) translateX(-2%)}}
-.hshade{position:absolute;inset:0;background:linear-gradient(270deg,#061727f2 0%,#061727d9 38%,#0617278c 62%,#06172733 100%),linear-gradient(0deg,#061727cc,transparent 40%)}
-.emblem{position:absolute;width:min(46vw,520px);left:-6vw;top:50%;margin-top:calc(min(46vw,520px)/-2);opacity:.12;animation:spin 90s linear infinite}
-@keyframes spin{to{transform:rotate(360deg)}}
-.hero .wrap{position:relative;width:100%;padding-block:64px 80px}
-.hin{max-width:620px}
-.hero h1{font-size:clamp(46px,8vw,92px);line-height:1.02;margin:14px 0 20px;letter-spacing:0;text-shadow:0 4px 30px #0008}
-.hero p{font-size:1.12rem;color:#e3eef6;margin:0 0 22px;max-width:36ch}
-.who{display:inline-block;background:#ffffff1f;border:1px solid #ffffff33;padding:6px 16px;border-radius:99px;font-size:.88rem;backdrop-filter:blur(6px)}
-.prof{font-size:1rem!important;color:#bfe9e5!important;border-inline-start:3px solid #3cc1b9;padding-inline-start:12px}
-.tourbtn{display:inline-flex;align-items:center;gap:14px;border:0;cursor:pointer;background:#3cc1b9;color:#04222b;font:700 1.15rem "Readex Pro",sans-serif;padding:12px 26px 12px 14px;border-radius:99px;min-height:64px;box-shadow:0 10px 40px #3cc1b966;transition:transform .15s}
-.tourbtn:hover{transform:scale(1.04)}
-.tourbtn span{width:44px;height:44px;border-radius:50%;background:#04222b;display:grid;place-items:center}
-.tourbtn svg{width:20px;height:20px;fill:#3cc1b9;margin-right:-3px}
-.tourhint{display:block;color:#bcd2e0;font-size:.85rem;margin:10px 4px 28px}
-.go{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;max-width:520px}
-.go a{display:flex;align-items:center;gap:12px;background:#ffffffeb;color:#0a2d47;text-decoration:none;font-weight:700;padding:14px;border-radius:18px;min-height:68px;font-size:1rem;transition:transform .15s,background .15s}
-.go a:hover{transform:translateY(-3px);background:#fff}
-.go span.ic{width:42px;height:42px;border-radius:12px;display:grid;place-items:center;flex:none;color:#fff}
-.go svg{width:24px;height:24px}
-.hcred{position:absolute;bottom:14px;left:20px;font-size:.75rem;color:#ffffffb3}
-/* stats */
-.stats{background:var(--sea);color:#fff;border-top:1px solid #ffffff1f}
-.stats .wrap{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;padding-block:26px}
-.stats div div,.stats .wrap>div{text-align:center;padding:6px 10px;border-inline-start:1px solid #ffffff26}
-.stats .wrap>div:first-child{border:0}
-.stats b{display:block;font-size:clamp(34px,5vw,52px);line-height:1.1;color:#7fe0d9}
-.stats span{font-size:.9rem;color:#d7e8f3}
-@media(max-width:700px){.stats .wrap{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:18px}.stats .wrap>div:nth-child(3){border:0}}
-/* reveal */
-.rv{opacity:0;transform:translateY(28px);transition:opacity .7s ease,transform .7s ease}
-.rv.in{opacity:1;transform:none}
-@media(prefers-reduced-motion:reduce){.rv{opacity:1;transform:none}.hbg,.emblem{animation:none}}
-/* tour */
-.tbar{position:absolute;top:0;right:0;left:0;height:5px;background:#ffffff22}
-.tbar i{display:block;height:100%;width:0;background:#3cc1b9}
-.tpause{position:absolute;top:14px;left:86px;z-index:2;border:0;border-radius:99px;height:60px;padding:0 22px;background:#3cc1b9;color:#04222b;font:700 1rem "Readex Pro",sans-serif;cursor:pointer;box-shadow:0 6px 20px #0008}
-/* sections */
-section.s{padding:72px 0;border-bottom:1px solid var(--line)}
-section.s:nth-of-type(even){background:var(--tile)}
-.head{display:flex;gap:18px;align-items:center;margin-bottom:12px}
-.num{width:64px;height:64px;flex:none;border-radius:18px;display:grid;place-items:center;color:#fff}
-.num svg{width:34px;height:34px}
-.head h2{font-size:clamp(30px,4.5vw,44px)}
-.lead{color:var(--soft);font-size:1.05rem;max-width:60ch;margin:0 0 36px}
-.c1{background:#c8382a}.c2{background:#11807b}.c3{background:#0a4f7a}.c4{background:#6b4bb0}
-:root .c3{background:light-dark(#0a4f7a,#2a78b0)}
-
-/* cards */
-.grid{display:grid;gap:24px;grid-template-columns:repeat(auto-fill,minmax(min(100%,320px),1fr))}
-.card{background:var(--bg);border:1px solid var(--line);border-radius:22px;overflow:hidden;display:flex;flex-direction:column}
-.card button.zoom{all:unset;cursor:zoom-in;display:block;width:100%;position:relative;background:#0002}
-.card button.zoom:focus-visible{outline:4px solid var(--red);outline-offset:-4px}
-.card img{width:100%;aspect-ratio:1/1;object-fit:cover;transition:transform .3s}
-.card button.zoom:hover img{transform:scale(1.03)}
-.tall img{aspect-ratio:3/4}
-.hint{position:absolute;bottom:12px;left:12px;background:#000a;color:#fff;font-size:.8rem;padding:6px 12px;border-radius:99px;display:flex;gap:6px;align-items:center}
-.hint svg{width:18px;height:18px}
-.body{padding:18px 20px 22px}
-.body h3{font-size:1.15rem;margin-bottom:8px}
-.body p{margin:0;color:var(--soft);font-size:.95rem}
-dl{margin:12px 0 0;display:grid;gap:6px;font-size:.92rem}
-dl div{display:flex;gap:8px}
-dt{font-weight:700;flex:none;color:var(--ink)}
-dd{margin:0;color:var(--soft)}
-.tag{display:inline-block;font-size:.78rem;font-weight:500;padding:3px 10px;border-radius:99px;background:var(--tile);color:var(--teal);margin-bottom:10px}
-section.s:nth-of-type(even) .tag{background:var(--bg)}
-
-#photoGrid{grid-template-columns:repeat(3,minmax(0,1fr))}
-#photoGrid .card:first-child{grid-column:span 2}
-@media(min-width:521px){
-#photoGrid .card:first-child img{aspect-ratio:auto;height:calc(100% + 0px);object-position:50% 45%}
-#photoGrid .card:first-child .zoom{min-height:0;height:100%}
-#photoGrid .card:first-child{display:grid;grid-template-rows:minmax(0,1fr) auto}
-#photoGrid .card:first-child .zoom{contain:size}
-}
-@media(max-width:860px){#photoGrid{grid-template-columns:repeat(2,minmax(0,1fr))}#photoGrid .card:first-child img{aspect-ratio:4/3;height:auto}}
-@media(max-width:520px){#photoGrid{grid-template-columns:minmax(0,1fr)}#photoGrid .card:first-child{grid-column:auto}}
-.chan{display:inline-flex;align-items:center;gap:10px;background:var(--red);color:#fff;text-decoration:none;font-weight:700;padding:14px 26px;border-radius:16px;min-height:56px}
-.chan:hover{filter:brightness(1.1)}
-/* story */
-.story{margin-top:56px}
-.story>h3{font-size:clamp(24px,3.4vw,32px);margin-bottom:8px}
-.sgrid{display:grid;gap:16px;grid-template-columns:repeat(3,minmax(0,1fr))}
-.sgrid .card img{aspect-ratio:3/4}
-.sgrid .body{padding:14px 16px 18px}
-.sgrid .body h3{font-size:1rem;margin-bottom:4px}
-.sgrid .body p{font-size:.88rem}
-@media(max-width:860px){.sgrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
-/* video */
-.vgrid{display:grid;gap:24px;grid-template-columns:repeat(3,minmax(0,1fr))}
-@media(max-width:700px){.vgrid{grid-template-columns:minmax(0,1fr);max-width:380px;margin:0 auto}}
-.vid{all:unset;cursor:pointer;display:block;width:100%;box-sizing:border-box;position:relative;border-radius:22px;overflow:hidden;color:#fff;aspect-ratio:9/16;max-height:560px;background:var(--sea)}
-.vid.wide{aspect-ratio:16/9;max-height:none}
-.vid img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.6;transition:opacity .2s,transform .3s}
-.vid:hover img{opacity:.7;transform:scale(1.03)}
-.vid:focus-visible{outline:4px solid var(--red);outline-offset:3px}
-.play{position:absolute;inset:0;display:grid;place-items:center}
-.play i{width:96px;height:96px;border-radius:50%;background:#fff;display:grid;place-items:center;box-shadow:0 10px 30px #0006}
-.play svg{width:42px;height:42px;fill:var(--red);margin-right:-6px}
-.vcap{position:absolute;right:0;left:0;bottom:0;padding:18px;background:linear-gradient(transparent,#000c)}
-.vcap b{display:block;font-size:1.1rem}
-.vcap small{font-size:.85rem;opacity:.9}
-.yt{display:inline-flex;align-items:center;gap:8px;margin-top:12px;font-weight:500;text-decoration:none;color:var(--red);min-height:44px}
-.ai{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:32px;align-items:center}
-
-/* growth */
-.steps{display:grid;gap:16px;grid-template-columns:repeat(auto-fill,minmax(min(100%,260px),1fr));counter-reset:st}
-.step{background:var(--bg);border-radius:20px;padding:22px;border:1px solid var(--line);border-top:6px solid var(--k)}
-.step h3{font-size:1.1rem;margin-bottom:6px}
-.step p{margin:0;color:var(--soft);font-size:.95rem}
-.note{font-size:.8rem;color:var(--soft);margin-top:18px}
-
-footer{background:var(--sea);color:#d7e8f3;padding:40px 0;text-align:center}
-footer b{color:#fff;font-size:1.1rem}
-.top{display:inline-flex;align-items:center;gap:8px;margin-top:16px;background:#fff;color:var(--sea);padding:12px 22px;border-radius:14px;text-decoration:none;font-weight:700;min-height:52px}
-
-/* dialog */
-dialog{border:0;padding:0;background:#000e;color:#fff;width:100vw;height:100dvh;max-width:none;max-height:none;margin:0}
-dialog::backdrop{background:#000c}
-.dlg{position:relative;width:100%;height:100%;display:flex;flex-direction:column}
-.stage{flex:1;display:grid;place-items:center;padding:12px 76px;min-height:0}
-.stage img{max-width:100%;max-height:calc(100dvh - 170px);object-fit:contain;border-radius:12px}
-.stage iframe{border:0;border-radius:14px;background:#000;width:min(100%,calc((100dvh - 190px)*9/16));aspect-ratio:9/16}
-.stage iframe.wide{width:min(100%,calc((100dvh - 190px)*16/9),1100px);aspect-ratio:16/9}
-.dcap{text-align:center;padding:10px 20px 18px;font-size:1rem}
-.dcap a{color:#ffb4aa}
-.x,.nv{position:absolute;border:0;border-radius:50%;width:60px;height:60px;background:#fff;color:#0b2236;cursor:pointer;display:grid;place-items:center;box-shadow:0 6px 20px #0008}
-.x{top:14px;left:14px;z-index:2}
-.x svg,.nv svg{width:30px;height:30px}
-.nv{top:50%;transform:translateY(-50%)}
-.nv.prev{right:10px}.nv.next{left:10px}
-.dlabel{position:absolute;top:24px;right:20px;font-size:.9rem;background:#fff2;padding:6px 12px;border-radius:99px}
-
-@media(max-width:860px){
- .hero{min-height:auto}
- .hshade{background:linear-gradient(0deg,#061727f5 0%,#061727e0 55%,#06172766 100%)}
- .hero .wrap{padding-block:120px 56px}
- .emblem{width:70vw;left:-20vw;top:30%;margin-top:0}
- .tpause{left:84px;height:56px;padding:0 16px}
- .ai{grid-template-columns:minmax(0,1fr)}
- .stage{padding:70px 8px 8px}
- .nv{top:auto;bottom:70px;transform:none}
- .logo span{font-size:.95rem}
-}
-@media(max-width:420px){.go{grid-template-columns:minmax(0,1fr)}}
-</style>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>الكويت بعدسة حسين · معرض أعمال حسين عادل الحسن</title>
+<meta name="description" content="الكويت بعدسة حسين: معرض أعمال حسين عادل الحسن، طالب إعلام علاقات عامة بجامعة الكويت. تصميم جرافيكي، تصوير فوتوغرافي، فيديو، وفيلم قصير بالذكاء الاصطناعي.">
+<meta name="theme-color" content="#0B1020">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ar_KW">
+<meta property="og:title" content="الكويت بعدسة حسين">
+<meta property="og:description" content="معرض أعمال حسين عادل الحسن: تصميم، تصوير، فيديو، وذكاء اصطناعي.">
+<meta property="og:image" content="https://afhaasan-tech.github.io/hussain-portfolio/img/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://afhaasan-tech.github.io/hussain-portfolio/">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<script>document.documentElement.classList.add('js');try{if(localStorage.getItem('review')==='1'||/[?&]review/.test(location.search)||location.hash==='#review')document.documentElement.classList.add('review')}catch(e){}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"حسين عادل حسين الحسن","alternateName":"Hussain Adel Hussain Alhassan","affiliation":{"@type":"CollegeOrUniversity","name":"جامعة الكويت"},"url":"https://afhaasan-tech.github.io/hussain-portfolio/","sameAs":["https://www.youtube.com/@HussainAlhasann"]}</script>
+<script type="module" src="/src/main.js"></script>
 </head>
 <body>
 <a class="skip" href="#main">انتقل إلى المحتوى</a>
 
-<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
  <defs>
-  <symbol id="star" viewBox="0 0 100 100"><path d="M50 4l11 23 25-7-7 25 23 11-23 11 7 25-25-7-11 23-11-23-25 7 7-25L4 61l23-11-23-11 25 7-7-25 25 7z" fill="currentColor"/></symbol>
-  <symbol id="i-design" viewBox="0 0 24 24"><path d="M12 3a9 9 0 0 0 0 18c1.1 0 1.7-.8 1.7-1.6 0-.5-.2-.8-.4-1.1-.3-.3-.4-.6-.4-1 0-.9.7-1.6 1.6-1.6H16a5 5 0 0 0 5-5c0-4.2-4-7.7-9-7.7z" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="7.5" cy="11" r="1.5" fill="currentColor"/><circle cx="10.5" cy="7" r="1.5" fill="currentColor"/><circle cx="15" cy="7.5" r="1.5" fill="currentColor"/></symbol>
-  <symbol id="i-photo" viewBox="0 0 24 24"><path d="M4 7h3l2-3h6l2 3h3v13H4z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><circle cx="12" cy="13" r="4" fill="none" stroke="currentColor" stroke-width="2"/></symbol>
-  <symbol id="i-video" viewBox="0 0 24 24"><rect x="3" y="6" width="13" height="12" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M16 10l5-3v10l-5-3z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></symbol>
-  <symbol id="i-ai" viewBox="0 0 24 24"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M19 15l.8 2.2L22 18l-2.2.8L19 21l-.8-2.2L16 18l2.2-.8z" fill="currentColor"/></symbol>
-  <symbol id="i-me" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M4 21c1-4.5 4.3-6.5 8-6.5s7 2 8 6.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
-  <symbol id="i-zoom" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2.2"/><path d="M16 16l5 5M11 8v6M8 11h6" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></symbol>
-  <symbol id="i-play" viewBox="0 0 24 24"><path d="M7 4l14 8-14 8z"/></symbol>
-  <symbol id="i-x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></symbol>
-  <symbol id="i-right" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></symbol>
-  <symbol id="i-left" viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></symbol>
-  <symbol id="i-up" viewBox="0 0 24 24"><path d="M5 15l7-7 7 7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></symbol>
-  <pattern id="stars" width="120" height="120" patternUnits="userSpaceOnUse"><use href="#star" width="60" height="60" x="0" y="0" color="#fff"/><use href="#star" width="60" height="60" x="60" y="60" color="#fff"/></pattern>
+  <symbol id="star" viewBox="0 0 100 100"><path d="M50 2 61 28 87 19 78 45 98 50 78 55 87 81 61 72 50 98 39 72 13 81 22 55 2 50 22 45 13 19 39 28z" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/><circle cx="50" cy="50" r="13" fill="none" stroke="currentColor" stroke-width="3"/><circle cx="50" cy="50" r="4.5" fill="currentColor"/></symbol>
+  <symbol id="i-play" viewBox="0 0 24 24"><path d="M7 4l14 8-14 8z" fill="currentColor"/></symbol>
+  <symbol id="i-pause" viewBox="0 0 24 24"><path d="M6 4h4v16H6zM14 4h4v16h-4z" fill="currentColor"/></symbol>
+  <symbol id="i-x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" fill="none"/></symbol>
+  <symbol id="i-next" viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" fill="none"/></symbol>
+  <symbol id="i-prev" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" fill="none"/></symbol>
+  <symbol id="i-zoom" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7" stroke="currentColor" stroke-width="2.2" fill="none"/><path d="M16 16l5 5M11 8v6M8 11h6" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" fill="none"/></symbol>
+  <symbol id="i-down" viewBox="0 0 24 24"><path d="M5 9l7 7 7-7" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" fill="none"/></symbol>
+  <symbol id="i-list" viewBox="0 0 24 24"><path d="M8 6h13M8 12h13M8 18h13M3.5 6h.01M3.5 12h.01M3.5 18h.01" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" fill="none"/></symbol>
+  <symbol id="i-ext" viewBox="0 0 24 24"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" fill="none"/></symbol>
+  <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" fill="none"/></symbol>
  </defs>
 </svg>
 
-<header>
- <div class="bar">
-  <a class="logo" href="#top"><svg aria-hidden="true" style="color:#3cc1b9"><use href="#star"/></svg><span>حسين عادل الحسن</span></a>
-  <div class="sz" role="group" aria-label="حجم الخط">
-   <button type="button" id="fsDown" aria-label="تصغير الخط">أ-</button>
-   <button type="button" id="fsUp" aria-label="تكبير الخط">أ+</button>
-  </div>
- </div>
- <nav aria-label="أقسام الموقع">
-  <ul>
-   <li><a href="#design"><svg aria-hidden="true"><use href="#i-design"/></svg>التصميم</a></li>
-   <li><a href="#photo"><svg aria-hidden="true"><use href="#i-photo"/></svg>التصوير</a></li>
-   <li><a href="#video"><svg aria-hidden="true"><use href="#i-video"/></svg>الفيديو</a></li>
-   <li><a href="#ai"><svg aria-hidden="true"><use href="#i-ai"/></svg>الذكاء الاصطناعي</a></li>
-   <li><a href="#about"><svg aria-hidden="true"><use href="#i-me"/></svg>من أنا</a></li>
-  </ul>
+<!-- cinematic opening -->
+<div id="intro" aria-hidden="true">
+ <div class="intro-glow"></div>
+ <svg class="intro-star" viewBox="0 0 100 100"><use href="#star"/></svg>
+ <p class="intro-sig">حسين</p>
+ <p class="intro-sub">الكويت بعدسة حسين</p>
+ <button type="button" id="introSkip" class="intro-skip" tabindex="-1">تخطّي</button>
+</div>
+
+<header id="bar" class="bar">
+ <a class="brand" href="#top" aria-label="الكويت بعدسة حسين، الصفحة الرئيسية">
+  <svg class="mark" aria-hidden="true"><use href="#star"/></svg>
+  <span class="brand-t"><b>حسين عادل الحسن</b><small>الكويت بعدسة حسين</small></span>
+ </a>
+ <nav class="nav" id="nav" aria-label="أقسام الموقع">
+  <a href="#design">التصميم</a>
+  <a href="#photo">التصوير</a>
+  <a href="#video">الفيديو</a>
+  <a href="#ai">الذكاء الاصطناعي</a>
+  <a href="#journey">رحلتي</a>
+  <a href="#about">من أنا</a>
  </nav>
+ <div class="bar-actions">
+  <button type="button" class="btn btn-ember sm" id="tourBtn2" data-magnetic aria-label="جولة المخرج"><svg aria-hidden="true"><use href="#i-play"/></svg><span>جولة المخرج</span></button>
+  <button type="button" class="btn btn-ghost sm" id="reviewBtn" aria-pressed="false" aria-label="المراجعة الأكاديمية"><svg aria-hidden="true"><use href="#i-list"/></svg><span>المراجعة الأكاديمية</span></button>
+  <button type="button" class="menu-btn" id="menuBtn" aria-label="القائمة" aria-expanded="false" aria-controls="nav"><svg aria-hidden="true"><use href="#i-menu"/></svg></button>
+ </div>
+ <div class="progress" aria-hidden="true"><i id="scrollBar"></i></div>
 </header>
 
 <main id="main">
-<div class="hero" id="top">
- <img class="hbg" src="img/p-opera.jpg" alt="" aria-hidden="true">
- <div class="hshade"></div>
- <svg class="emblem" aria-hidden="true" viewBox="0 0 100 100"><use href="#star" color="#ffffff"/></svg>
- <div class="wrap">
-  <div class="hin">
-   <span class="who">معرض أعمال · مقرر مهارات الوسائط الرقمية</span>
-   <h1>الكويت<br>بعدسة حسين</h1>
-   <p>أهلاً بك! أنا حسين عادل الحسن. هنا تجد ما صنعته هذا الفصل: تصاميم، صور، فيديوهات، وفيلم بالذكاء الاصطناعي.</p>
-   <p class="prof" id="prof" hidden></p>
-   <button class="tourbtn" type="button" id="tourBtn"><span><svg aria-hidden="true"><use href="#i-play"/></svg></span>ابدأ جولة في المعرض</button>
-   <small class="tourhint">جولة تلقائية تعرض لك كل الأعمال واحداً تلو الآخر، فقط شاهد.</small>
-   <div class="go">
-    <a href="#design"><span class="ic c1"><svg aria-hidden="true"><use href="#i-design"/></svg></span>التصميم</a>
-    <a href="#photo"><span class="ic c2"><svg aria-hidden="true"><use href="#i-photo"/></svg></span>التصوير</a>
-    <a href="#video"><span class="ic c3"><svg aria-hidden="true"><use href="#i-video"/></svg></span>الفيديو</a>
-    <a href="#ai"><span class="ic c4"><svg aria-hidden="true"><use href="#i-ai"/></svg></span>الذكاء الاصطناعي</a>
+ <!-- HERO -->
+ <section class="hero" id="top" aria-labelledby="h1">
+  <div class="triptych" aria-hidden="true">
+   <picture class="tp tp-1"><source type="image/avif" srcset="img/p-towers-640.avif 640w, img/p-towers-1280.avif 900w" sizes="34vw"><source type="image/webp" srcset="img/p-towers-640.webp 640w, img/p-towers-1280.webp 900w" sizes="34vw"><img src="img/p-towers.jpg" alt="" width="900" height="1600" decoding="async"></picture>
+   <picture class="tp tp-2"><source type="image/avif" srcset="img/p-opera-640.avif 640w, img/p-opera-1280.avif 900w" sizes="34vw"><source type="image/webp" srcset="img/p-opera-640.webp 640w, img/p-opera-1280.webp 900w" sizes="34vw"><img src="img/p-opera.jpg" alt="" width="900" height="1600" fetchpriority="high" decoding="async"></picture>
+   <picture class="tp tp-3"><source type="image/avif" srcset="img/p-night-640.avif 640w, img/p-night-1280.avif 900w" sizes="34vw"><source type="image/webp" srcset="img/p-night-640.webp 640w, img/p-night-1280.webp 900w" sizes="34vw"><img src="img/p-night.jpg" alt="" width="900" height="1600" decoding="async"></picture>
+  </div>
+  <div class="hero-shade" aria-hidden="true"></div>
+  <canvas id="gl" aria-hidden="true"></canvas>
+  <div class="hero-in">
+   <p class="kicker" data-hero>معرض أعمال · مقرر مهارات الوسائط الرقمية</p>
+   <h1 id="h1" data-hero><span class="l1">الكويت</span><span class="l2">بعدسة <em>حسين</em></span></h1>
+   <p class="lede" data-hero>أنا حسين عادل الحسن. هنا ما صنعته هذا الفصل: تصاميم، وصور، وفيديوهات، وفيلم قصير بالذكاء الاصطناعي.</p>
+   <div class="cta" data-hero>
+    <button type="button" class="btn btn-ember lg" id="tourBtn" data-magnetic><svg aria-hidden="true"><use href="#i-play"/></svg><span>ابدأ جولة المخرج</span></button>
+    <button type="button" class="btn btn-ghost lg" id="reviewBtn2"><svg aria-hidden="true"><use href="#i-list"/></svg><span>وصول مباشر للأعمال</span></button>
+   </div>
+   <p class="hint" data-hero>الجولة تعرض كل الأعمال بالترتيب، وتنتظر انتهاء كل فيديو. يمكنك إيقافها أو الخروج منها في أي لحظة.</p>
+  </div>
+  <ul class="facts" aria-label="أعمال الفصل بالأرقام" data-hero>
+   <li><b data-count="3">3</b><span>تصاميم</span></li>
+   <li><b data-count="11">11</b><span>صورة</span></li>
+   <li><b data-count="3">3</b><span>فيديوهات</span></li>
+   <li><b data-count="1">1</b><span>فيلم بالذكاء الاصطناعي</span></li>
+  </ul>
+  <a class="scroll-cue" href="#design" aria-label="انزل لمشاهدة الأعمال"><svg aria-hidden="true"><use href="#i-down"/></svg></a>
+  <p class="photo-credit">الصور من تصويري · مركز الشيخ جابر الأحمد الثقافي، أبراج الكويت، حديقة الشهيد</p>
+ </section>
+
+ <!-- ACADEMIC REVIEW MODE (hidden unless chosen) -->
+ <section id="reviewPanel" class="review" aria-labelledby="h-review" hidden></section>
+
+ <!-- 01 DESIGN -->
+ <section class="sec sec-design" id="design" aria-labelledby="h-design">
+  <div class="wrap">
+   <header class="sec-head" data-reveal>
+    <span class="no" aria-hidden="true">01</span>
+    <div><h2 id="h-design">التصميم الجرافيكي</h2><p>ثلاثة تصاميم صنعتها في Canva. لكل تصميم جمهور ورسالة، وهذا ما يهمّ طالب علاقات عامة قبل جمال الشكل.</p></div>
+   </header>
+   <div id="designCases" class="cases"></div>
+  </div>
+ </section>
+
+ <!-- 02 PHOTO -->
+ <section class="sec sec-photo" id="photo" aria-labelledby="h-photo">
+  <div class="wrap">
+   <header class="sec-head" data-reveal>
+    <span class="no" aria-hidden="true">02</span>
+    <div><h2 id="h-photo">التصوير الفوتوغرافي</h2><p>صور التقطتها في الكويت، ومع كل صورة فكرتها وطريقة تصويرها.</p></div>
+   </header>
+   <div id="photoGallery" class="gallery"></div>
+  </div>
+  <div class="bread" id="bread" aria-labelledby="h-bread">
+   <div class="wrap bread-intro" data-reveal>
+    <p class="eyebrow">قصة مصوّرة</p>
+    <h3 id="h-bread">رحلة الخبز</h3>
+    <p>ست صور من مخبز جمعية النزهة تحكي رحلة الخبز، من العجين حتى يد الزبون.</p>
+    <a class="skip-story" href="#video">تخطّي القصة ←</a>
+   </div>
+   <div id="storyList" class="story-list"></div>
+   <div id="storyStage" class="story-stage" hidden></div>
+  </div>
+ </section>
+
+ <!-- 03 VIDEO -->
+ <section class="sec sec-video" id="video" aria-labelledby="h-video">
+  <div class="wrap">
+   <header class="sec-head" data-reveal>
+    <span class="no" aria-hidden="true">03</span>
+    <div><h2 id="h-video">التصوير الفيديوغرافي</h2><p>ثلاثة أنماط صحفية صوّرتها وعدّلتها: مقابلة، واستطلاع رأي، ولقطات مساندة. الأغلفة لقطات حقيقية من الفيديوهات نفسها.</p></div>
+   </header>
+   <div id="videoRow" class="vrow"></div>
+   <p class="center"><a class="btn btn-ghost" href="https://www.youtube.com/@HussainAlhasann" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-ext"/></svg><span>كل أعمالي على قناتي في يوتيوب</span></a></p>
+  </div>
+ </section>
+
+ <!-- 04 AI -->
+ <section class="sec sec-ai" id="ai" aria-labelledby="h-ai">
+  <div class="wrap">
+   <header class="sec-head" data-reveal>
+    <span class="no" aria-hidden="true">04</span>
+    <div><h2 id="h-ai">الذكاء الاصطناعي</h2><p>فيلم قصير كامل صنعته بأدوات الذكاء الاصطناعي.</p></div>
+   </header>
+   <div id="aiFeature" class="ai-feature"></div>
+  </div>
+ </section>
+
+ <!-- JOURNEY -->
+ <section class="sec sec-journey" id="journey" aria-labelledby="h-journey">
+  <div class="wrap">
+   <header class="sec-head" data-reveal>
+    <span class="no" aria-hidden="true">٥</span>
+    <div><h2 id="h-journey">رحلتي خلال الفصل</h2><p>أربع مهارات تعلمتها، وتحت كل مهارة الأعمال التي تثبتها. اضغط على مهارة لتراها.</p></div>
+   </header>
+   <div id="tracks" class="tracks"></div>
+   <div id="proof" class="proof" aria-live="polite"></div>
+  </div>
+ </section>
+
+ <!-- ABOUT -->
+ <section class="sec sec-about" id="about" aria-labelledby="h-about">
+  <div class="wrap about-grid">
+   <div data-reveal>
+    <p class="eyebrow">من أنا</p>
+    <h2 id="h-about">حسين عادل حسين الحسن</h2>
+    <p class="about-text" id="aboutText"></p>
+    <ul class="about-meta">
+     <li><span>الجامعة</span><b>جامعة الكويت</b></li>
+     <li><span>التخصص</span><b>إعلام · علاقات عامة</b></li>
+     <li><span>المقرر</span><b>مهارات الوسائط الرقمية</b></li>
+     <li><span>تحت إشراف</span><b>الدكتور أحمد الشهاب</b></li>
+    </ul>
+    <p><a class="btn btn-ember" href="https://www.youtube.com/@HussainAlhasann" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-ext"/></svg><span>قناتي في يوتيوب</span></a></p>
+   </div>
+   <div class="about-art" aria-hidden="true">
+    <svg class="sig-svg" viewBox="0 0 400 220"><use href="#star" class="big-star" x="100" y="10" width="200" height="200"/></svg>
+    <p class="sig-name">حسين</p>
    </div>
   </div>
- </div>
- <span class="hcred">الصورة من تصويري: مركز الشيخ جابر الأحمد الثقافي</span>
-</div>
-
-<div class="stats" aria-label="أعمال الفصل بالأرقام">
- <div class="wrap">
-  <div><b data-n="3">3</b><span>تصاميم في Canva</span></div>
-  <div><b data-n="11">11</b><span>صورة فوتوغرافية</span></div>
-  <div><b data-n="3">3</b><span>فيديوهات قصيرة</span></div>
-  <div><b data-n="4">4</b><span>ساعات لصنع فيلم بالذكاء الاصطناعي</span></div>
- </div>
-</div>
-
-<section class="s" id="design" aria-labelledby="h-design">
- <div class="wrap">
-  <div class="head"><span class="num c1"><svg aria-hidden="true"><use href="#i-design"/></svg></span><h2 id="h-design">التصميم الجرافيكي</h2></div>
-  <p class="lead">تصاميم صنعتها في Canva. لكل تصميم جمهور ورسالة. اضغط على أي تصميم لتراه كبيراً.</p>
-  <div class="grid" id="designGrid"></div>
- </div>
-</section>
-
-<section class="s" id="photo" aria-labelledby="h-photo">
- <div class="wrap">
-  <div class="head"><span class="num c2"><svg aria-hidden="true"><use href="#i-photo"/></svg></span><h2 id="h-photo">التصوير الفوتوغرافي</h2></div>
-  <p class="lead">صور التقطتها في الكويت، ومع كل صورة شرح لفكرتها وطريقة تصويرها.</p>
-  <div class="grid tall" id="photoGrid"></div>
-  <div class="story">
-   <h3>قصة مصوّرة: رحلة الخبز</h3>
-   <p class="lead" style="margin-bottom:22px">ست صور من مخبز جمعية النزهة تحكي رحلة الخبز، من العجين حتى يد الزبون.</p>
-   <div class="sgrid" id="storyGrid"></div>
-  </div>
- </div>
-</section>
-
-<section class="s" id="video" aria-labelledby="h-video">
- <div class="wrap">
-  <div class="head"><span class="num c3"><svg aria-hidden="true"><use href="#i-video"/></svg></span><h2 id="h-video">التصوير الفيديوغرافي</h2></div>
-  <p class="lead">فيديوهات قصيرة صوّرتها وعدّلتها: مقابلة، واستطلاع رأي، ولقطات مساندة. اضغط على زر التشغيل لتشاهد.</p>
-  <div class="vgrid" id="videoGrid"></div>
-  <p style="text-align:center;margin:36px 0 0"><a class="chan" href="https://www.youtube.com/@HussainAlhasann" target="_blank" rel="noopener"><svg aria-hidden="true" width="26" height="26"><use href="#i-video"/></svg>شاهد كل أعمالي على قناتي في يوتيوب</a></p>
- </div>
-</section>
-
-<section class="s" id="ai" aria-labelledby="h-ai">
- <div class="wrap">
-  <div class="head"><span class="num c4"><svg aria-hidden="true"><use href="#i-ai"/></svg></span><h2 id="h-ai">الذكاء الاصطناعي</h2></div>
-  <p class="lead">عمل صنعته بمساعدة أدوات الذكاء الاصطناعي.</p>
-  <div class="ai">
-   <button class="vid wide" type="button" data-v="3" aria-label="شغّل فيديو الذكاء الاصطناعي">
-    <img src="img/ai-cover.jpg" alt="" loading="lazy">
-    <span class="play"><i><svg><use href="#i-play"/></svg></i></span>
-    <span class="vcap"><b>آخر زيارة</b><small>اضغط للمشاهدة</small></span>
-   </button>
-   <div>
-    <span class="tag">ذكاء اصطناعي</span>
-    <h3 style="font-size:1.4rem;margin-bottom:10px">آخر زيارة</h3>
-    <p style="color:var(--soft);margin:0">فيلم قصير مدته دقيقة ونصف، صنعته بالكامل بأدوات الذكاء الاصطناعي، واستغرق إنتاجه 4 ساعات من العمل. شاب يقف أمام باب بيت قديم في الليل، يقرأ رسالة تحمل ذكريات زيارته الأخيرة، فتغلبه دموعه. تعلمت كيف أكتب وصفاً دقيقاً لكل مشهد، وأحافظ على ملامح الشخصية نفسها بين اللقطات، وأختار الموسيقى المناسبة للمشاعر.</p>
-    <a class="yt" href="https://youtu.be/epPrxvVuJ-k" target="_blank" rel="noopener">شاهد على يوتيوب</a>
-   </div>
-  </div>
- </div>
-</section>
-
-<section class="s" id="about" aria-labelledby="h-about">
- <div class="wrap">
-  <div class="head"><span class="num c2"><svg aria-hidden="true"><use href="#i-me"/></svg></span><h2 id="h-about">من أنا</h2></div>
-  <p class="lead" style="margin-bottom:0">أنا حسين عادل الحسن، طالب إعلام تخصص علاقات عامة، أحب أن أوثّق الكويت بعدستي: معالمها، وشوارعها في الليل، وناسها في أماكن عملهم مثل المخبز. هذا الفصل جرّبت التصميم في Canva، والتصوير الفوتوغرافي، وصناعة الفيديو، وصنعت فيلماً قصيراً كاملاً بالذكاء الاصطناعي. أنشر فيديوهاتي على <a href="https://www.youtube.com/@HussainAlhasann" target="_blank" rel="noopener" style="color:var(--red);font-weight:700">قناتي في يوتيوب</a>.</p>
- </div>
-</section>
-
-<section class="s" id="journey" aria-labelledby="h-journey">
- <div class="wrap">
-  <div class="head"><span class="num c3"><svg aria-hidden="true"><use href="#i-me"/></svg></span><h2 id="h-journey">رحلتي هذا الفصل</h2></div>
-  <p class="lead">ما تعلمته في كل مجال، من البداية حتى الآن.</p>
-  <div class="steps" id="steps"></div>
- </div>
-</section>
+ </section>
 </main>
 
-<footer>
+<footer class="foot">
  <div class="wrap">
-  <svg aria-hidden="true" width="40" height="40" style="color:#3cc1b9;margin:0 auto 10px;display:block"><use href="#star"/></svg>
-  <b>حسين عادل الحسن</b>
-  <p style="margin:6px 0 0">معرض أعمال المشروع النهائي · 2026</p>
-  <p id="footProf" hidden style="margin:4px 0 0;color:#bfe9e5"></p>
-  <p style="margin:4px 0 0;font-size:.85rem;opacity:.85">جميع الأعمال من إنتاجي. صُمّم الموقع بمساعدة Claude.</p>
-  <a class="top" href="#top"><svg aria-hidden="true" width="22" height="22"><use href="#i-up"/></svg>العودة للأعلى</a>
+  <svg class="mark lg" aria-hidden="true"><use href="#star"/></svg>
+  <b>الكويت بعدسة حسين</b>
+  <p>حسين عادل الحسن · جامعة الكويت · إعلام وعلاقات عامة</p>
+  <p>مقرر مهارات الوسائط الرقمية · تحت إشراف الدكتور أحمد الشهاب · 2026</p>
+  <p class="small">جميع الأعمال من إنتاجي. صُمّم الموقع بمساعدة Claude.</p>
+  <a class="btn btn-ghost sm" href="#top"><svg aria-hidden="true"><use href="#i-down" style="transform:rotate(180deg);transform-origin:center"/></svg><span>العودة للأعلى</span></a>
  </div>
 </footer>
 
-<dialog id="dlg" aria-label="عرض العمل">
- <div class="dlg">
-  <div class="tbar" id="tbar" hidden><i id="tprog"></i></div>
-  <span class="dlabel" id="dcount"></span>
-  <button class="tpause" type="button" id="tPause" hidden>إيقاف مؤقت</button>
-  <button class="x" type="button" id="dClose" aria-label="إغلاق"><svg><use href="#i-x"/></svg></button>
-  <button class="nv prev" type="button" id="dPrev" aria-label="السابق"><svg><use href="#i-right"/></svg></button>
-  <button class="nv next" type="button" id="dNext" aria-label="التالي"><svg><use href="#i-left"/></svg></button>
-  <div class="stage" id="stage"></div>
-  <div class="dcap" id="dcap"></div>
+<!-- lightbox -->
+<dialog id="lightbox" class="lb" aria-label="عرض العمل بالحجم الكامل">
+ <div class="lb-in">
+  <div class="lb-top"><span id="lbCount" class="lb-count"></span>
+   <button type="button" class="ico" id="lbZoom" aria-label="تكبير أو تصغير"><svg aria-hidden="true"><use href="#i-zoom"/></svg></button>
+   <button type="button" class="ico" id="lbClose" aria-label="إغلاق"><svg aria-hidden="true"><use href="#i-x"/></svg></button></div>
+  <div class="lb-stage" id="lbStage"></div>
+  <button type="button" class="ico lb-nav lb-prev" id="lbPrev" aria-label="السابق"><svg aria-hidden="true"><use href="#i-prev"/></svg></button>
+  <button type="button" class="ico lb-nav lb-next" id="lbNext" aria-label="التالي"><svg aria-hidden="true"><use href="#i-next"/></svg></button>
+  <div class="lb-cap" id="lbCap"></div>
  </div>
 </dialog>
 
-<script>
-{
-const designs=[
- {img:'d-barca',t:'ثماني مباريات وثمانية انتصارات',k:'منشور إخباري رياضي',who:'متابعو كرة القدم على وسائل التواصل',msg:'خبر سريع بعنوان كبير وصورة مليئة بالحماس'},
- {img:'d-ramadan',t:'تهنئة بشهر رمضان',k:'بطاقة تهنئة',who:'العائلة والأصدقاء',msg:'دفء لمّة العائلة في رمضان، بألوان هادئة وزخارف إسلامية'},
- {img:'d-pottery',t:'دورة تدريبية في فن الخزف',k:'إعلان فعالية',who:'محبو الفن من كل الأعمار',msg:'كل معلومات الدورة (الموعد، المكان، الرسوم) في نظرة واحدة'}
-];
-const photos=[
- {img:'p-opera',t:'مركز الشيخ جابر الأحمد الثقافي',p:'مركز الشيخ جابر الأحمد الثقافي',d:'تصوير مركز الشيخ جابر الأحمد الثقافي في دولة الكويت، وتسليط الضوء على جمال تصميمه المعماري وتفاصيله الهندسية المميزة، من خلال عدستي بأسلوب فني وإبداعي.'},
- {img:'p-towers',t:'أبراج الكويت',p:'أبراج الكويت',d:'تصوير أبراج الكويت في أجواء نهارية، مع إبراز جمال تصميمها المعماري المميز وتناسق ألوانها مع السماء الزرقاء، وظهور علم الكويت ليعكس الهوية الوطنية وجمال المعلم.'},
- {img:'p-night',t:'حديقة الشهيد ليلاً',p:'حديقة الشهيد',d:'تصوير ليلي لحديقة الشهيد في الكويت، يبرز جمال الممرات والإضاءة الليلية مع ظهور أبراج مدينة الكويت في الخلفية، في مشهد يجمع بين الطبيعة وجمال المدينة.'},
- {img:'p-van',t:'فولكس واجن الكلاسيكية',p:'تصوير منتجات',d:'تُظهر الصورة سيارة فولكس واجن الكلاسيكية (Volkswagen) بلونها الأخضر الفاتح وتصميمها التراثي المميز، مع التركيز على الواجهة الأمامية والشعار والتفاصيل القديمة للمركبة. اعتمدت في التصوير على قاعدة التماثل والتكوين المركزي، مع استخدام زاوية تصوير منخفضة لإبراز تفاصيل السيارة، والاستفادة من الخطوط الهندسية والإضاءة المحيطة لإضافة عمق وجمالية للصورة.'},
- {img:'p-tennis',t:'لحظة الإرسال',p:'تصوير رياضي',d:'تصور الصورة لاعب تنس أثناء تنفيذ الإرسال، مع ظهور الكرة والمضرب في لحظة حركية مميزة. اعتمدت على زاوية تصوير مرتفعة وقاعدة الأثلاث، مع استخدام المساحة السلبية وخطوط الملعب لإبراز حركة اللاعب وإضافة عمق وتوازن للصورة.'}
-];
-const story=[
- {img:'p-bake0',t:'المخبز',d:'لقطة من مخبز جمعية النزهة، تبين الخبازين وهم يشتغلون والزبون ينطر طلبه. صورة توثق الأجواء اليومية وحركة المخبز.'},
- {img:'p-bake00',t:'العجن',d:'الخباز وهو يجهّز العجين ويشكّله بيده قبل دخوله الفرن. توثق الصورة دقة الشغل والجهد اللي يبذله الخباز عشان يوصل الخبز طازج للزبائن.'},
- {img:'p-bake1',t:'التقطيع',d:'الخباز يقطّع العجين ويشكّل الكرات وحدة وحدة.'},
- {img:'p-bake2',t:'التجهيز',d:'بعد تجهيز العجين، يبدأ الخباز بتغطيته وتجهيزه للفرن، عشان يتحول إلى خبز طازج وجاهز للزبائن.'},
- {img:'p-bake3',t:'في التنور',d:'هني الخباز يبدأ يدخل العجين داخل الفرن التقليدي، وسط الحرارة العالية، عشان يتحول من عجين إلى خبز طازج. لقطة توثق أهم مرحلة في صناعة الخبز.'},
- {img:'p-bake4',t:'من الفرن إلى يد الزبون',d:'هني توصل رحلة الخبز لنهايتها، ونشوف الزبون وهو يستلم الخبز الطازج بعد ما خلص الخباز تجهيزه، من الفرن إلى يد الزبون.'}
-];
-const videos=[
- {id:'Y2uDfe5nXrA',t:'مقابلة مع لاعب فنون قتالية',k:'مقابلة',cover:'p-towers'},
- {id:'TuzjgP6kvkQ',t:'استطلاع رأي',k:'استطلاع',cover:'p-night'},
- {id:'BP9YCa3bpfM',t:'لقطات B-roll',k:'لقطات مساندة',cover:'p-opera'},
- {id:'epPrxvVuJ-k',t:'آخر زيارة',cover:'ai-cover',wide:true}
-];
-const steps=[
- {k:'#c8382a',t:'التصميم',d:'بدأت بقوالب جاهزة، ثم صرت أختار الخطوط والألوان بنفسي وأرتب المعلومات حسب أهميتها.'},
- {k:'#11807b',t:'التصوير',d:'تعلمت قاعدة الأثلاث، والخطوط القائدة، واختيار الزاوية والوقت المناسب للضوء.'},
- {k:'#0a4f7a',t:'الفيديو',d:'تعلمت تصوير لقطات قصيرة متنوعة، وقصّها وترتيبها مع الموسيقى لتحكي قصة.'},
- {k:'#6b4bb0',t:'الذكاء الاصطناعي',d:'تعلمت كتابة وصف دقيق للأداة، ومقارنة النتائج، واختيار الأفضل وتحسينه.'}
-];
-const $=i=>document.getElementById(i);
-/* اسم الدكتور/ة والمقرر: يظهر في الواجهة وأسفل الموقع عند تعبئته */
-const TEACHER='الدكتور أحمد الشهاب',COURSE='مقرر مهارات الوسائط الرقمية';
-let framed=false;try{framed=window.self!==window.top}catch(e){framed=true}
-const zoomHint='<span class="hint"><svg><use href="#i-zoom"/></svg>تكبير</span>';
+<!-- cinema (single video) -->
+<dialog id="theater" class="lb th" aria-label="مشاهدة الفيديو">
+ <div class="lb-in">
+  <div class="lb-top"><span id="thCount" class="lb-count"></span>
+   <button type="button" class="ico" id="thClose" aria-label="إغلاق"><svg aria-hidden="true"><use href="#i-x"/></svg></button></div>
+  <div class="th-stage"><div id="thPlayer" class="th-player"></div><p id="thMsg" class="th-msg" hidden></p></div>
+  <button type="button" class="ico lb-nav lb-prev" id="thPrev" aria-label="السابق"><svg aria-hidden="true"><use href="#i-prev"/></svg></button>
+  <button type="button" class="ico lb-nav lb-next" id="thNext" aria-label="التالي"><svg aria-hidden="true"><use href="#i-next"/></svg></button>
+  <div class="lb-cap" id="thCap"></div>
+ </div>
+</dialog>
 
-$('designGrid').innerHTML=designs.map((d,i)=>`<article class="card"><button class="zoom" type="button" data-g="d" data-i="${i}" aria-label="كبّر تصميم: ${d.t}"><img src="img/${d.img}-s.jpg" alt="${d.t}" loading="lazy">${zoomHint}</button><div class="body"><span class="tag">${d.k} · Canva</span><h3>${d.t}</h3><dl><div><dt>لمن؟</dt><dd>${d.who}</dd></div><div><dt>الرسالة:</dt><dd>${d.msg}</dd></div></dl></div></article>`).join('');
+<!-- director's mode -->
+<dialog id="director" class="dir" aria-label="جولة المخرج">
+ <div class="dir-in">
+  <div class="dir-prog" id="dirProg" role="progressbar" aria-label="تقدم الجولة" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"></div>
+  <div class="dir-top">
+   <span class="dir-chap" id="dirChap"></span>
+   <span class="dir-count" id="dirCount"></span>
+   <button type="button" class="ico" id="dirMenu" aria-label="الفصول" aria-haspopup="true"><svg aria-hidden="true"><use href="#i-list"/></svg></button>
+   <button type="button" class="ico" id="dirClose" aria-label="خروج من الجولة"><svg aria-hidden="true"><use href="#i-x"/></svg></button>
+  </div>
+  <div class="dir-chapters" id="dirChapters" hidden></div>
+  <div class="dir-stage" id="dirStage"></div>
+  <div class="dir-cap" id="dirCap" aria-live="polite"></div>
+  <div class="dir-ctl">
+   <button type="button" class="ico" id="dirPrev" aria-label="السابق"><svg aria-hidden="true"><use href="#i-prev"/></svg></button>
+   <button type="button" class="ico big" id="dirPlay" aria-label="إيقاف مؤقت"><svg aria-hidden="true"><use href="#i-pause"/></svg></button>
+   <button type="button" class="ico" id="dirNext" aria-label="التالي"><svg aria-hidden="true"><use href="#i-next"/></svg></button>
+  </div>
+ </div>
+</dialog>
 
-$('photoGrid').innerHTML=photos.map((p,i)=>`<article class="card"><button class="zoom" type="button" data-g="p" data-i="${i}" aria-label="كبّر صورة: ${p.t}"><img src="img/${p.img}-s.jpg" alt="${p.t}، ${p.p}" loading="lazy">${zoomHint}</button><div class="body"><span class="tag">${p.p}</span><h3>${p.t}</h3><p>${p.d}</p></div></article>`).join('');
+<div class="cursor" id="cursor" aria-hidden="true"></div>
 
-$('storyGrid').innerHTML=story.map((p,i)=>`<article class="card"><button class="zoom" type="button" data-g="s" data-i="${i}" aria-label="كبّر صورة: ${p.t}"><img src="img/${p.img}-s.jpg" alt="${p.t}: ${p.d}" loading="lazy">${zoomHint}</button><div class="body"><h3>${i+1}. ${p.t}</h3><p>${p.d}</p></div></article>`).join('');
-
-$('videoGrid').innerHTML=videos.slice(0,3).map((v,i)=>`<div><button class="vid" type="button" data-v="${i}" aria-label="شغّل ${v.t}"><img src="img/${v.cover}-s.jpg" alt="" loading="lazy"><span class="play"><i><svg><use href="#i-play"/></svg></i></span><span class="vcap"><b>${v.t}</b><small>اضغط للمشاهدة</small></span></button><a class="yt" href="https://youtube.com/shorts/${v.id}" target="_blank" rel="noopener">شاهد على يوتيوب</a></div>`).join('');
-
-if(framed)document.querySelectorAll('.vcap small').forEach(e=>e.textContent='اضغط للمشاهدة (يفتح في يوتيوب)');
-$('steps').innerHTML=steps.map(s=>`<div class="step" style="--k:${s.k}"><h3>${s.t}</h3><p>${s.d}</p></div>`).join('');
-
-/* font size */
-const sizes=[17,19,22,25];let fi=1;
-try{const s=+localStorage.getItem('fs');if(s>=0&&s<4)fi=s}catch(e){}
-const applyFs=()=>{document.documentElement.style.setProperty('--fs',sizes[fi]+'px');try{localStorage.setItem('fs',fi)}catch(e){}};
-applyFs();
-$('fsUp').addEventListener('click',()=>{if(fi<3){fi++;applyFs()}});
-$('fsDown').addEventListener('click',()=>{if(fi>0){fi--;applyFs()}});
-
-/* viewer */
-const dlg=$('dlg'),stage=$('stage'),cap=$('dcap'),cnt=$('dcount');
-let list=[],cur=0,kind='';
-function show(){
- const it=list[cur];
- if(kind==='v'){
-  stage.innerHTML=`<iframe class="${it.wide?'wide':''}" src="https://www.youtube-nocookie.com/embed/${it.id}?autoplay=1&rel=0&playsinline=1" title="${it.t}" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>`;
-  cap.innerHTML=`${it.t} · <a href="https://youtu.be/${it.id}" target="_blank" rel="noopener">إذا لم يعمل الفيديو، افتحه في يوتيوب</a>`;
- }else{
-  stage.innerHTML=`<img src="img/${it.img}.jpg" alt="${it.t}">`;
-  cap.textContent=it.t+(it.d?' · '+it.d:'');
- }
- const many=list.length>1;
- $('dPrev').hidden=$('dNext').hidden=!many;
- cnt.textContent=many?`${cur+1} من ${list.length}`:'';
- cnt.hidden=!many;
-}
-function open(l,i,k){stopTour();list=l;cur=i;kind=k;show();dlg.showModal();$('dClose').focus()}
-/* tour */
-let tour=false,tt=null,playing=false;const TDUR=6000;
-const tourList=[...designs.map(d=>({...d,d:d.msg})),...photos,...story];
-function arm(){clearTimeout(tt);const pr=$('tprog');pr.style.transition='none';pr.style.width='0';if(!playing)return;void pr.offsetWidth;pr.style.transition=`width ${TDUR}ms linear`;pr.style.width='100%';tt=setTimeout(()=>{cur=(cur+1)%list.length;show();arm()},TDUR)}
-function startTour(){list=tourList;cur=0;kind='i';tour=true;playing=true;$('tbar').hidden=false;$('tPause').hidden=false;$('tPause').textContent='إيقاف مؤقت';show();dlg.showModal();$('tPause').focus();arm()}
-function stopTour(){tour=false;playing=false;clearTimeout(tt);$('tbar').hidden=true;$('tPause').hidden=true}
-$('tourBtn').addEventListener('click',startTour);
-$('tPause').addEventListener('click',()=>{playing=!playing;$('tPause').textContent=playing?'إيقاف مؤقت':'تشغيل';arm()});
-function close(){dlg.close()}
-dlg.addEventListener('close',()=>{if(!dlg.open){stage.innerHTML='';stopTour()}});
-function step(n){cur=(cur+n+list.length)%list.length;show();if(tour)arm()}
-$('dClose').addEventListener('click',close);
-$('dPrev').addEventListener('click',()=>step(-1));
-$('dNext').addEventListener('click',()=>step(1));
-dlg.addEventListener('click',e=>{if(e.target===stage||e.target.classList.contains('dlg'))close()});
-dlg.addEventListener('keydown',e=>{if(list.length<2)return;if(e.key==='ArrowLeft')step(1);if(e.key==='ArrowRight')step(-1)});
-let sx=null;
-stage.addEventListener('touchstart',e=>{sx=e.touches[0].clientX},{passive:true});
-stage.addEventListener('touchend',e=>{if(sx===null||kind==='v')return;const dx=e.changedTouches[0].clientX-sx;if(Math.abs(dx)>50)step(dx<0?-1:1);sx=null});
-document.addEventListener('click',e=>{
- const z=e.target.closest('[data-g]');if(z){open({d:designs,p:photos,s:story}[z.dataset.g],+z.dataset.i,'i');return}
- const v=e.target.closest('[data-v]');if(v&&framed){const it=videos[+v.dataset.v];const a=document.createElement('a');a.href='https://youtu.be/'+it.id;a.target='_blank';a.rel='noopener';a.click();return}
- if(v){const i=+v.dataset.v;i===3?open([videos[3]],0,'v'):open(videos.slice(0,3),i,'v')}
-});
-
-/* teacher */
-if(TEACHER){const t='تحت إشراف: '+TEACHER+(COURSE?' · '+COURSE:'');$('prof').textContent=t;$('prof').hidden=false;$('footProf').textContent=t;$('footProf').hidden=false}
-/* reveal */
-const rvs=document.querySelectorAll('.card,.step,.vid,.head,.lead,.story>h3,.ai>div');
-if('IntersectionObserver' in window&&!matchMedia('(prefers-reduced-motion: reduce)').matches){rvs.forEach(e=>e.classList.add('rv'));const ro=new IntersectionObserver(es=>es.forEach(en=>{if(en.isIntersecting){en.target.classList.add('in');ro.unobserve(en.target)}}),{rootMargin:'0px 0px -8% 0px'});rvs.forEach(e=>ro.observe(e))}
-/* highlight nav */
-const links=[...document.querySelectorAll('nav a')];
-const obs=new IntersectionObserver(es=>{es.forEach(en=>{if(en.isIntersecting)links.forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+en.target.id))})},{rootMargin:'-45% 0px -50% 0px'});
-document.querySelectorAll('section.s').forEach(s=>obs.observe(s));
-}
-</script>
+<noscript><div class="noscript">هذا المعرض يحتاج JavaScript. يمكنك مشاهدة الفيديوهات مباشرة من <a href="https://www.youtube.com/@HussainAlhasann">قناة حسين على يوتيوب</a>.</div></noscript>
 </body>
 </html>
