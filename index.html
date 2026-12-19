@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>الكويت بعدسة حسين</title>
+<meta name="claude:search" content="معرض أعمال إبداعية لطالب، باللغة العربية. يضم أربعة أقسام: تصميم جرافيك بكانفا، تصوير فوتوغرافي، فيديو، وأعمال بالذكاء الاصطناعي. صفحة واحدة بأزرار كبيرة وصور تُكبَّر باللمس، بألوان أزرق البحر والفيروزي ونقشة النجمة الثمانية. يشبه ملف الأعمال (Portfolio) الشخصي.">
+<meta name="description" content="معرض أعمال حسين عادل الحسن: تصميم، تصوير، فيديو، وذكاء اصطناعي.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Readex+Pro:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#071a2b);
+--ink:light-dark(#0b2236,#eef5fb);
+--soft:light-dark(#4a5d70,#a9bccd);
+--sea:light-dark(#0a4f7a,#0f3e60);
+--sea-ink:#ffffff;
+--tile:light-dark(#e8f4f6,#0d2a40);
+--teal:light-dark(#11807b,#3cc1b9);
+--red:light-dark(#c8382a,#ff6b5a);
+--line:light-dark(#d5e3ea,#1d3d56);
+--fs:19px}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:96px;font-size:var(--fs)}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
+body{margin:0;background:var(--bg);color:var(--ink);font:1rem/1.7 "Readex Pro",Tahoma,"Segoe UI",Arial,sans-serif;overflow-x:clip}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit}
+h1,h2,h3{line-height:1.2;margin:0}
+.wrap{max-width:1240px;margin:0 auto;padding:0 20px}
+:focus-visible{outline:4px solid var(--red);outline-offset:3px;border-radius:10px}
+.skip{position:absolute;right:-999px;top:8px;background:var(--red);color:#fff;padding:12px 18px;border-radius:12px;z-index:99}
+.skip:focus{right:12px}
+
+/* header */
+header{position:sticky;top:0;z-index:20;background:var(--sea);color:var(--sea-ink);box-shadow:0 2px 14px #0003}
+.bar{display:flex;align-items:center;gap:12px;padding:10px 20px;max-width:1240px;margin:0 auto}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:700;font-size:1.05rem;flex:1}
+.logo svg{width:38px;height:38px;flex:none}
+.sz{display:flex;gap:6px}
+.sz button{width:48px;height:48px;border-radius:12px;border:2px solid #ffffff66;background:transparent;color:#fff;font:700 18px "Readex Pro",sans-serif;cursor:pointer}
+.sz button:hover{background:#ffffff22}
+nav{background:var(--sea);border-top:1px solid #ffffff22}
+nav ul{list-style:none;margin:0 auto;padding:8px 20px 10px;display:flex;gap:8px;max-width:1240px;overflow-x:auto}
+nav li{flex:none}
+nav a{display:flex;align-items:center;gap:8px;white-space:nowrap;text-decoration:none;color:#fff;font-weight:500;padding:10px 16px;min-height:52px;border-radius:14px;background:#ffffff14;font-size:.95rem}
+nav a:hover,nav a.on{background:#fff;color:var(--sea)}
+nav svg{width:24px;height:24px;flex:none}
+
+/* hero */
+.hero{background:var(--sea);color:#fff;position:relative;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:40px;align-items:center;padding-block:48px 56px}
+.hero .star-bg{position:absolute;inset:0;opacity:.09;pointer-events:none}
+.hero h1{font-size:clamp(40px,7vw,68px);line-height:1.05;margin:8px 0 18px}
+.hero p{font-size:1.1rem;color:#d7e8f3;margin:0 0 28px;max-width:34ch}
+.who{display:inline-block;background:#ffffff1c;padding:6px 14px;border-radius:99px;font-size:.9rem}
+.go{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;max-width:520px}
+.go a{display:flex;align-items:center;gap:12px;background:#fff;color:var(--sea);text-decoration:none;font-weight:700;padding:16px;border-radius:18px;min-height:72px;font-size:1rem;transition:transform .15s}
+.go a:hover{transform:translateY(-3px)}
+.go span.ic{width:44px;height:44px;border-radius:12px;display:grid;place-items:center;flex:none;color:#fff}
+.go svg{width:26px;height:26px}
+.hero figure{margin:0;position:relative}
+.hero figure img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 40%;border-radius:28px;box-shadow:0 24px 60px #0006}
+.hero figcaption{position:absolute;bottom:14px;right:14px;left:14px;background:#071a2bcc;padding:10px 14px;border-radius:14px;font-size:.85rem}
+
+/* sections */
+section.s{padding:72px 0;border-bottom:1px solid var(--line)}
+section.s:nth-of-type(even){background:var(--tile)}
+.head{display:flex;gap:18px;align-items:center;margin-bottom:12px}
+.num{width:64px;height:64px;flex:none;border-radius:18px;display:grid;place-items:center;color:#fff}
+.num svg{width:34px;height:34px}
+.head h2{font-size:clamp(30px,4.5vw,44px)}
+.lead{color:var(--soft);font-size:1.05rem;max-width:60ch;margin:0 0 36px}
+.c1{background:#c8382a}.c2{background:#11807b}.c3{background:#0a4f7a}.c4{background:#6b4bb0}
+:root .c3{background:light-dark(#0a4f7a,#2a78b0)}
+
+/* cards */
+.grid{display:grid;gap:24px;grid-template-columns:repeat(auto-fill,minmax(min(100%,320px),1fr))}
+.card{background:var(--bg);border:1px solid var(--line);border-radius:22px;overflow:hidden;display:flex;flex-direction:column}
+.card button.zoom{all:unset;cursor:zoom-in;display:block;width:100%;position:relative;background:#0002}
+.card button.zoom:focus-visible{outline:4px solid var(--red);outline-offset:-4px}
+.card img{width:100%;aspect-ratio:1/1;object-fit:cover;transition:transform .3s}
+.card button.zoom:hover img{transform:scale(1.03)}
+.tall img{aspect-ratio:3/4}
+.hint{position:absolute;bottom:12px;left:12px;background:#000a;color:#fff;font-size:.8rem;padding:6px 12px;border-radius:99px;display:flex;gap:6px;align-items:center}
+.hint svg{width:18px;height:18px}
+.body{padding:18px 20px 22px}
+.body h3{font-size:1.15rem;margin-bottom:8px}
+.body p{margin:0;color:var(--soft);font-size:.95rem}
+dl{margin:12px 0 0;display:grid;gap:6px;font-size:.92rem}
+dl div{display:flex;gap:8px}
+dt{font-weight:700;flex:none;color:var(--ink)}
+dd{margin:0;color:var(--soft)}
+.tag{display:inline-block;font-size:.78rem;font-weight:500;padding:3px 10px;border-radius:99px;background:var(--tile);color:var(--teal);margin-bottom:10px}
+section.s:nth-of-type(even) .tag{background:var(--bg)}
+
+#photoGrid{grid-template-columns:repeat(3,minmax(0,1fr))}
+#photoGrid .card:first-child{grid-column:span 2}
+@media(min-width:521px){
+#photoGrid .card:first-child img{aspect-ratio:auto;height:calc(100% + 0px);object-position:50% 45%}
+#photoGrid .card:first-child .zoom{min-height:0;height:100%}
+#photoGrid .card:first-child{display:grid;grid-template-rows:minmax(0,1fr) auto}
+#photoGrid .card:first-child .zoom{contain:size}
+}
+@media(max-width:860px){#photoGrid{grid-template-columns:repeat(2,minmax(0,1fr))}#photoGrid .card:first-child img{aspect-ratio:4/3;height:auto}}
+@media(max-width:520px){#photoGrid{grid-template-columns:minmax(0,1fr)}#photoGrid .card:first-child{grid-column:auto}}
+.chan{display:inline-flex;align-items:center;gap:10px;background:var(--red);color:#fff;text-decoration:none;font-weight:700;padding:14px 26px;border-radius:16px;min-height:56px}
+.chan:hover{filter:brightness(1.1)}
+/* story */
+.story{margin-top:56px}
+.story>h3{font-size:clamp(24px,3.4vw,32px);margin-bottom:8px}
+.sgrid{display:grid;gap:16px;grid-template-columns:repeat(3,minmax(0,1fr))}
+.sgrid .card img{aspect-ratio:3/4}
+.sgrid .body{padding:14px 16px 18px}
+.sgrid .body h3{font-size:1rem;margin-bottom:4px}
+.sgrid .body p{font-size:.88rem}
+@media(max-width:860px){.sgrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+/* video */
+.vgrid{display:grid;gap:24px;grid-template-columns:repeat(3,minmax(0,1fr))}
+@media(max-width:700px){.vgrid{grid-template-columns:minmax(0,1fr);max-width:380px;margin:0 auto}}
+.vid{all:unset;cursor:pointer;display:block;width:100%;box-sizing:border-box;position:relative;border-radius:22px;overflow:hidden;color:#fff;aspect-ratio:9/16;max-height:560px;background:var(--sea)}
+.vid.wide{aspect-ratio:16/9;max-height:none}
+.vid img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.6;transition:opacity .2s,transform .3s}
+.vid:hover img{opacity:.7;transform:scale(1.03)}
+.vid:focus-visible{outline:4px solid var(--red);outline-offset:3px}
+.play{position:absolute;inset:0;display:grid;place-items:center}
+.play i{width:96px;height:96px;border-radius:50%;background:#fff;display:grid;place-items:center;box-shadow:0 10px 30px #0006}
+.play svg{width:42px;height:42px;fill:var(--red);margin-right:-6px}
+.vcap{position:absolute;right:0;left:0;bottom:0;padding:18px;background:linear-gradient(transparent,#000c)}
+.vcap b{display:block;font-size:1.1rem}
+.vcap small{font-size:.85rem;opacity:.9}
+.yt{display:inline-flex;align-items:center;gap:8px;margin-top:12px;font-weight:500;text-decoration:none;color:var(--red);min-height:44px}
+.ai{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:32px;align-items:center}
+
+/* growth */
+.steps{display:grid;gap:16px;grid-template-columns:repeat(auto-fill,minmax(min(100%,260px),1fr));counter-reset:st}
+.step{background:var(--bg);border-radius:20px;padding:22px;border:1px solid var(--line);border-top:6px solid var(--k)}
+.step h3{font-size:1.1rem;margin-bottom:6px}
+.step p{margin:0;color:var(--soft);font-size:.95rem}
+.note{font-size:.8rem;color:var(--soft);margin-top:18px}
+
+footer{background:var(--sea);color:#d7e8f3;padding:40px 0;text-align:center}
+footer b{color:#fff;font-size:1.1rem}
+.top{display:inline-flex;align-items:center;gap:8px;margin-top:16px;background:#fff;color:var(--sea);padding:12px 22px;border-radius:14px;text-decoration:none;font-weight:700;min-height:52px}
+
+/* dialog */
+dialog{border:0;padding:0;background:#000e;color:#fff;width:100vw;height:100dvh;max-width:none;max-height:none;margin:0}
+dialog::backdrop{background:#000c}
+.dlg{position:relative;width:100%;height:100%;display:flex;flex-direction:column}
+.stage{flex:1;display:grid;place-items:center;padding:12px 76px;min-height:0}
+.stage img{max-width:100%;max-height:calc(100dvh - 170px);object-fit:contain;border-radius:12px}
+.stage iframe{border:0;border-radius:14px;background:#000;width:min(100%,calc((100dvh - 190px)*9/16));aspect-ratio:9/16}
+.stage iframe.wide{width:min(100%,calc((100dvh - 190px)*16/9),1100px);aspect-ratio:16/9}
+.dcap{text-align:center;padding:10px 20px 18px;font-size:1rem}
+.dcap a{color:#ffb4aa}
+.x,.nv{position:absolute;border:0;border-radius:50%;width:60px;height:60px;background:#fff;color:#0b2236;cursor:pointer;display:grid;place-items:center;box-shadow:0 6px 20px #0008}
+.x{top:14px;left:14px;z-index:2}
+.x svg,.nv svg{width:30px;height:30px}
+.nv{top:50%;transform:translateY(-50%)}
+.nv.prev{right:10px}.nv.next{left:10px}
+.dlabel{position:absolute;top:24px;right:20px;font-size:.9rem;background:#fff2;padding:6px 12px;border-radius:99px}
+
+@media(max-width:860px){
+ .hero .wrap{grid-template-columns:minmax(0,1fr);padding-block:28px 40px;gap:24px}
+ .hero figure{order:-1}
+ .hero figure img{aspect-ratio:16/11;object-position:50% 35%}
+ .ai{grid-template-columns:minmax(0,1fr)}
+ .stage{padding:70px 8px 8px}
+ .nv{top:auto;bottom:70px;transform:none}
+ .logo span{font-size:.95rem}
+ .hero figcaption{font-size:.72rem;padding:6px 10px;bottom:10px;right:10px;left:10px}
+}
+@media(max-width:420px){.go{grid-template-columns:minmax(0,1fr)}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">انتقل إلى المحتوى</a>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+ <defs>
+  <symbol id="star" viewBox="0 0 100 100"><path d="M50 4l11 23 25-7-7 25 23 11-23 11 7 25-25-7-11 23-11-23-25 7 7-25L4 61l23-11-23-11 25 7-7-25 25 7z" fill="currentColor"/></symbol>
+  <symbol id="i-design" viewBox="0 0 24 24"><path d="M12 3a9 9 0 0 0 0 18c1.1 0 1.7-.8 1.7-1.6 0-.5-.2-.8-.4-1.1-.3-.3-.4-.6-.4-1 0-.9.7-1.6 1.6-1.6H16a5 5 0 0 0 5-5c0-4.2-4-7.7-9-7.7z" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="7.5" cy="11" r="1.5" fill="currentColor"/><circle cx="10.5" cy="7" r="1.5" fill="currentColor"/><circle cx="15" cy="7.5" r="1.5" fill="currentColor"/></symbol>
+  <symbol id="i-photo" viewBox="0 0 24 24"><path d="M4 7h3l2-3h6l2 3h3v13H4z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><circle cx="12" cy="13" r="4" fill="none" stroke="currentColor" stroke-width="2"/></symbol>
+  <symbol id="i-video" viewBox="0 0 24 24"><rect x="3" y="6" width="13" height="12" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M16 10l5-3v10l-5-3z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></symbol>
+  <symbol id="i-ai" viewBox="0 0 24 24"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M19 15l.8 2.2L22 18l-2.2.8L19 21l-.8-2.2L16 18l2.2-.8z" fill="currentColor"/></symbol>
+  <symbol id="i-me" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M4 21c1-4.5 4.3-6.5 8-6.5s7 2 8 6.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+  <symbol id="i-zoom" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2.2"/><path d="M16 16l5 5M11 8v6M8 11h6" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></symbol>
+  <symbol id="i-play" viewBox="0 0 24 24"><path d="M7 4l14 8-14 8z"/></symbol>
+  <symbol id="i-x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></symbol>
+  <symbol id="i-right" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-left" viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-up" viewBox="0 0 24 24"><path d="M5 15l7-7 7 7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <pattern id="stars" width="120" height="120" patternUnits="userSpaceOnUse"><use href="#star" width="60" height="60" x="0" y="0" color="#fff"/><use href="#star" width="60" height="60" x="60" y="60" color="#fff"/></pattern>
+ </defs>
+</svg>
+
+<header>
+ <div class="bar">
+  <a class="logo" href="#top"><svg aria-hidden="true" style="color:#3cc1b9"><use href="#star"/></svg><span>حسين عادل الحسن</span></a>
+  <div class="sz" role="group" aria-label="حجم الخط">
+   <button type="button" id="fsDown" aria-label="تصغير الخط">أ-</button>
+   <button type="button" id="fsUp" aria-label="تكبير الخط">أ+</button>
+  </div>
+ </div>
+ <nav aria-label="أقسام الموقع">
+  <ul>
+   <li><a href="#design"><svg aria-hidden="true"><use href="#i-design"/></svg>التصميم</a></li>
+   <li><a href="#photo"><svg aria-hidden="true"><use href="#i-photo"/></svg>التصوير</a></li>
+   <li><a href="#video"><svg aria-hidden="true"><use href="#i-video"/></svg>الفيديو</a></li>
+   <li><a href="#ai"><svg aria-hidden="true"><use href="#i-ai"/></svg>الذكاء الاصطناعي</a></li>
+   <li><a href="#journey"><svg aria-hidden="true"><use href="#i-me"/></svg>رحلتي</a></li>
+  </ul>
+ </nav>
+</header>
+
+<main id="main">
+<div class="hero" id="top">
+ <svg class="star-bg" aria-hidden="true" width="100%" height="100%"><rect width="100%" height="100%" fill="url(#stars)"/></svg>
+ <div class="wrap">
+  <div>
+   <span class="who">معرض أعمال · المشروع النهائي</span>
+   <h1>الكويت بعدسة حسين</h1>
+   <p>أهلاً بك! أنا حسين عادل الحسن. هنا تجد ما صنعته هذا الفصل: تصاميم، صور، فيديوهات، وأعمال بالذكاء الاصطناعي. اضغط على أي زر لتبدأ.</p>
+   <div class="go">
+    <a href="#design"><span class="ic c1"><svg aria-hidden="true"><use href="#i-design"/></svg></span>التصميم</a>
+    <a href="#photo"><span class="ic c2"><svg aria-hidden="true"><use href="#i-photo"/></svg></span>التصوير</a>
+    <a href="#video"><span class="ic c3"><svg aria-hidden="true"><use href="#i-video"/></svg></span>الفيديو</a>
+    <a href="#ai"><span class="ic c4"><svg aria-hidden="true"><use href="#i-ai"/></svg></span>الذكاء الاصطناعي</a>
+   </div>
+  </div>
+  <figure>
+   <img src="img/p-opera.jpg" alt="واجهة مركز الشيخ جابر الأحمد الثقافي بنقوش النجمة الثمانية وانعكاسها على الماء" width="900" height="1600">
+   <figcaption>من تصويري: مركز الشيخ جابر الأحمد الثقافي. نقشة النجمة في هذا المبنى هي رمز موقعي.</figcaption>
+  </figure>
+ </div>
+</div>
+
+<section class="s" id="design" aria-labelledby="h-design">
+ <div class="wrap">
+  <div class="head"><span class="num c1"><svg aria-hidden="true"><use href="#i-design"/></svg></span><h2 id="h-design">التصميم الجرافيكي</h2></div>
+  <p class="lead">تصاميم صنعتها في Canva. لكل تصميم جمهور ورسالة. اضغط على أي تصميم لتراه كبيراً.</p>
+  <div class="grid" id="designGrid"></div>
+ </div>
+</section>
+
+<section class="s" id="photo" aria-labelledby="h-photo">
+ <div class="wrap">
+  <div class="head"><span class="num c2"><svg aria-hidden="true"><use href="#i-photo"/></svg></span><h2 id="h-photo">التصوير الفوتوغرافي</h2></div>
+  <p class="lead">صور التقطتها في الكويت، ومع كل صورة شرح لفكرتها وطريقة تصويرها.</p>
+  <div class="grid tall" id="photoGrid"></div>
+  <div class="story">
+   <h3>قصة مصوّرة: رحلة الخبز</h3>
+   <p class="lead" style="margin-bottom:22px">ست صور من مخبز جمعية النزهة تحكي رحلة الخبز، من العجين حتى يد الزبون.</p>
+   <div class="sgrid" id="storyGrid"></div>
+  </div>
+ </div>
+</section>
+
+<section class="s" id="video" aria-labelledby="h-video">
+ <div class="wrap">
+  <div class="head"><span class="num c3"><svg aria-hidden="true"><use href="#i-video"/></svg></span><h2 id="h-video">التصوير الفيديوغرافي</h2></div>
+  <p class="lead">فيديوهات قصيرة صوّرتها وعدّلتها: مقابلة، واستطلاع رأي، ولقطات مساندة. اضغط على زر التشغيل لتشاهد.</p>
+  <div class="vgrid" id="videoGrid"></div>
+  <p style="text-align:center;margin:36px 0 0"><a class="chan" href="https://www.youtube.com/@HussainAlhasann" target="_blank" rel="noopener"><svg aria-hidden="true" width="26" height="26"><use href="#i-video"/></svg>شاهد كل أعمالي على قناتي في يوتيوب</a></p>
+ </div>
+</section>
+
+<section class="s" id="ai" aria-labelledby="h-ai">
+ <div class="wrap">
+  <div class="head"><span class="num c4"><svg aria-hidden="true"><use href="#i-ai"/></svg></span><h2 id="h-ai">الذكاء الاصطناعي</h2></div>
+  <p class="lead">عمل صنعته بمساعدة أدوات الذكاء الاصطناعي.</p>
+  <div class="ai">
+   <button class="vid wide" type="button" data-v="3" aria-label="شغّل فيديو الذكاء الاصطناعي">
+    <img src="img/ai-cover.jpg" alt="" loading="lazy">
+    <span class="play"><i><svg><use href="#i-play"/></svg></i></span>
+    <span class="vcap"><b>آخر زيارة</b><small>اضغط للمشاهدة</small></span>
+   </button>
+   <div>
+    <span class="tag">ذكاء اصطناعي</span>
+    <h3 style="font-size:1.4rem;margin-bottom:10px">آخر زيارة</h3>
+    <p style="color:var(--soft);margin:0">فيلم قصير مدته دقيقة ونصف، صنعته بالكامل بأدوات الذكاء الاصطناعي، واستغرق إنتاجه 4 ساعات من العمل. شاب يقف أمام باب بيت قديم في الليل، يقرأ رسالة تحمل ذكريات زيارته الأخيرة، فتغلبه دموعه. تعلمت كيف أكتب وصفاً دقيقاً لكل مشهد، وأحافظ على ملامح الشخصية نفسها بين اللقطات، وأختار الموسيقى المناسبة للمشاعر.</p>
+    <a class="yt" href="https://youtu.be/epPrxvVuJ-k" target="_blank" rel="noopener">شاهد على يوتيوب</a>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="s" id="journey" aria-labelledby="h-journey">
+ <div class="wrap">
+  <div class="head"><span class="num c3"><svg aria-hidden="true"><use href="#i-me"/></svg></span><h2 id="h-journey">رحلتي هذا الفصل</h2></div>
+  <p class="lead">ما تعلمته في كل مجال، من البداية حتى الآن.</p>
+  <div class="steps" id="steps"></div>
+ </div>
+</section>
+</main>
+
+<footer>
+ <div class="wrap">
+  <svg aria-hidden="true" width="40" height="40" style="color:#3cc1b9;margin:0 auto 10px;display:block"><use href="#star"/></svg>
+  <b>حسين عادل الحسن</b>
+  <p style="margin:6px 0 0">معرض أعمال المشروع النهائي · 2026</p>
+  <p style="margin:4px 0 0;font-size:.85rem;opacity:.85">جميع الأعمال من إنتاجي. صُمّم الموقع بمساعدة Claude.</p>
+  <a class="top" href="#top"><svg aria-hidden="true" width="22" height="22"><use href="#i-up"/></svg>العودة للأعلى</a>
+ </div>
+</footer>
+
+<dialog id="dlg" aria-label="عرض العمل">
+ <div class="dlg">
+  <span class="dlabel" id="dcount"></span>
+  <button class="x" type="button" id="dClose" aria-label="إغلاق"><svg><use href="#i-x"/></svg></button>
+  <button class="nv prev" type="button" id="dPrev" aria-label="السابق"><svg><use href="#i-right"/></svg></button>
+  <button class="nv next" type="button" id="dNext" aria-label="التالي"><svg><use href="#i-left"/></svg></button>
+  <div class="stage" id="stage"></div>
+  <div class="dcap" id="dcap"></div>
+ </div>
+</dialog>
+
+<script>
+{
+const designs=[
+ {img:'d-barca',t:'ثماني مباريات وثمانية انتصارات',k:'منشور إخباري رياضي',who:'متابعو كرة القدم على وسائل التواصل',msg:'خبر سريع بعنوان كبير وصورة مليئة بالحماس'},
+ {img:'d-ramadan',t:'تهنئة بشهر رمضان',k:'بطاقة تهنئة',who:'العائلة والأصدقاء',msg:'دفء لمّة العائلة في رمضان، بألوان هادئة وزخارف إسلامية'},
+ {img:'d-pottery',t:'دورة تدريبية في فن الخزف',k:'إعلان فعالية',who:'محبو الفن من كل الأعمار',msg:'كل معلومات الدورة (الموعد، المكان، الرسوم) في نظرة واحدة'}
+];
+const photos=[
+ {img:'p-opera',t:'مركز الشيخ جابر الأحمد الثقافي',p:'مركز الشيخ جابر الأحمد الثقافي',d:'تصوير مركز الشيخ جابر الأحمد الثقافي في دولة الكويت، وتسليط الضوء على جمال تصميمه المعماري وتفاصيله الهندسية المميزة، من خلال عدستي بأسلوب فني وإبداعي.'},
+ {img:'p-towers',t:'أبراج الكويت',p:'أبراج الكويت',d:'تصوير أبراج الكويت في أجواء نهارية، مع إبراز جمال تصميمها المعماري المميز وتناسق ألوانها مع السماء الزرقاء، وظهور علم الكويت ليعكس الهوية الوطنية وجمال المعلم.'},
+ {img:'p-night',t:'حديقة الشهيد ليلاً',p:'حديقة الشهيد',d:'تصوير ليلي لحديقة الشهيد في الكويت، يبرز جمال الممرات والإضاءة الليلية مع ظهور أبراج مدينة الكويت في الخلفية، في مشهد يجمع بين الطبيعة وجمال المدينة.'},
+ {img:'p-van',t:'فولكس واجن الكلاسيكية',p:'تصوير منتجات',d:'تُظهر الصورة سيارة فولكس واجن الكلاسيكية (Volkswagen) بلونها الأخضر الفاتح وتصميمها التراثي المميز، مع التركيز على الواجهة الأمامية والشعار والتفاصيل القديمة للمركبة. اعتمدت في التصوير على قاعدة التماثل والتكوين المركزي، مع استخدام زاوية تصوير منخفضة لإبراز تفاصيل السيارة، والاستفادة من الخطوط الهندسية والإضاءة المحيطة لإضافة عمق وجمالية للصورة.'},
+ {img:'p-tennis',t:'لحظة الإرسال',p:'تصوير رياضي',d:'تصور الصورة لاعب تنس أثناء تنفيذ الإرسال، مع ظهور الكرة والمضرب في لحظة حركية مميزة. اعتمدت على زاوية تصوير مرتفعة وقاعدة الأثلاث، مع استخدام المساحة السلبية وخطوط الملعب لإبراز حركة اللاعب وإضافة عمق وتوازن للصورة.'}
+];
+const story=[
+ {img:'p-bake0',t:'المخبز',d:'لقطة من مخبز جمعية النزهة، تبين الخبازين وهم يشتغلون والزبون ينطر طلبه. صورة توثق الأجواء اليومية وحركة المخبز.'},
+ {img:'p-bake00',t:'العجن',d:'الخباز وهو يجهّز العجين ويشكّله بيده قبل دخوله الفرن. توثق الصورة دقة الشغل والجهد اللي يبذله الخباز عشان يوصل الخبز طازج للزبائن.'},
+ {img:'p-bake1',t:'التقطيع',d:'الخباز يقطّع العجين ويشكّل الكرات وحدة وحدة.'},
+ {img:'p-bake2',t:'التجهيز',d:'بعد تجهيز العجين، يبدأ الخباز بتغطيته وتجهيزه للفرن، عشان يتحول إلى خبز طازج وجاهز للزبائن.'},
+ {img:'p-bake3',t:'في التنور',d:'هني الخباز يبدأ يدخل العجين داخل الفرن التقليدي، وسط الحرارة العالية، عشان يتحول من عجين إلى خبز طازج. لقطة توثق أهم مرحلة في صناعة الخبز.'},
+ {img:'p-bake4',t:'من الفرن إلى يد الزبون',d:'هني توصل رحلة الخبز لنهايتها، ونشوف الزبون وهو يستلم الخبز الطازج بعد ما خلص الخباز تجهيزه، من الفرن إلى يد الزبون.'}
+];
+const videos=[
+ {id:'Y2uDfe5nXrA',t:'مقابلة مع لاعب فنون قتالية',k:'مقابلة',cover:'p-towers'},
+ {id:'TuzjgP6kvkQ',t:'استطلاع رأي',k:'استطلاع',cover:'p-night'},
+ {id:'BP9YCa3bpfM',t:'لقطات B-roll',k:'لقطات مساندة',cover:'p-opera'},
+ {id:'epPrxvVuJ-k',t:'آخر زيارة',cover:'ai-cover',wide:true}
+];
+const steps=[
+ {k:'#c8382a',t:'التصميم',d:'بدأت بقوالب جاهزة، ثم صرت أختار الخطوط والألوان بنفسي وأرتب المعلومات حسب أهميتها.'},
+ {k:'#11807b',t:'التصوير',d:'تعلمت قاعدة الأثلاث، والخطوط القائدة، واختيار الزاوية والوقت المناسب للضوء.'},
+ {k:'#0a4f7a',t:'الفيديو',d:'تعلمت تصوير لقطات قصيرة متنوعة، وقصّها وترتيبها مع الموسيقى لتحكي قصة.'},
+ {k:'#6b4bb0',t:'الذكاء الاصطناعي',d:'تعلمت كتابة وصف دقيق للأداة، ومقارنة النتائج، واختيار الأفضل وتحسينه.'}
+];
+const $=i=>document.getElementById(i);
+let framed=false;try{framed=window.self!==window.top}catch(e){framed=true}
+const zoomHint='<span class="hint"><svg><use href="#i-zoom"/></svg>تكبير</span>';
+
+$('designGrid').innerHTML=designs.map((d,i)=>`<article class="card"><button class="zoom" type="button" data-g="d" data-i="${i}" aria-label="كبّر تصميم: ${d.t}"><img src="img/${d.img}-s.jpg" alt="${d.t}" loading="lazy">${zoomHint}</button><div class="body"><span class="tag">${d.k} · Canva</span><h3>${d.t}</h3><dl><div><dt>لمن؟</dt><dd>${d.who}</dd></div><div><dt>الرسالة:</dt><dd>${d.msg}</dd></div></dl></div></article>`).join('');
+
+$('photoGrid').innerHTML=photos.map((p,i)=>`<article class="card"><button class="zoom" type="button" data-g="p" data-i="${i}" aria-label="كبّر صورة: ${p.t}"><img src="img/${p.img}-s.jpg" alt="${p.t}، ${p.p}" loading="lazy">${zoomHint}</button><div class="body"><span class="tag">${p.p}</span><h3>${p.t}</h3><p>${p.d}</p></div></article>`).join('');
+
+$('storyGrid').innerHTML=story.map((p,i)=>`<article class="card"><button class="zoom" type="button" data-g="s" data-i="${i}" aria-label="كبّر صورة: ${p.t}"><img src="img/${p.img}-s.jpg" alt="${p.t}: ${p.d}" loading="lazy">${zoomHint}</button><div class="body"><h3>${i+1}. ${p.t}</h3><p>${p.d}</p></div></article>`).join('');
+
+$('videoGrid').innerHTML=videos.slice(0,3).map((v,i)=>`<div><button class="vid" type="button" data-v="${i}" aria-label="شغّل ${v.t}"><img src="img/${v.cover}-s.jpg" alt="" loading="lazy"><span class="play"><i><svg><use href="#i-play"/></svg></i></span><span class="vcap"><b>${v.t}</b><small>اضغط للمشاهدة</small></span></button><a class="yt" href="https://youtube.com/shorts/${v.id}" target="_blank" rel="noopener">شاهد على يوتيوب</a></div>`).join('');
+
+if(framed)document.querySelectorAll('.vcap small').forEach(e=>e.textContent='اضغط للمشاهدة (يفتح في يوتيوب)');
+$('steps').innerHTML=steps.map(s=>`<div class="step" style="--k:${s.k}"><h3>${s.t}</h3><p>${s.d}</p></div>`).join('');
+
+/* font size */
+const sizes=[17,19,22,25];let fi=1;
+try{const s=+localStorage.getItem('fs');if(s>=0&&s<4)fi=s}catch(e){}
+const applyFs=()=>{document.documentElement.style.setProperty('--fs',sizes[fi]+'px');try{localStorage.setItem('fs',fi)}catch(e){}};
+applyFs();
+$('fsUp').addEventListener('click',()=>{if(fi<3){fi++;applyFs()}});
+$('fsDown').addEventListener('click',()=>{if(fi>0){fi--;applyFs()}});
+
+/* viewer */
+const dlg=$('dlg'),stage=$('stage'),cap=$('dcap'),cnt=$('dcount');
+let list=[],cur=0,kind='';
+function show(){
+ const it=list[cur];
+ if(kind==='v'){
+  stage.innerHTML=`<iframe class="${it.wide?'wide':''}" src="https://www.youtube-nocookie.com/embed/${it.id}?autoplay=1&rel=0&playsinline=1" title="${it.t}" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>`;
+  cap.innerHTML=`${it.t} · <a href="https://youtu.be/${it.id}" target="_blank" rel="noopener">إذا لم يعمل الفيديو، افتحه في يوتيوب</a>`;
+ }else{
+  stage.innerHTML=`<img src="img/${it.img}.jpg" alt="${it.t}">`;
+  cap.textContent=it.t+(it.d?' · '+it.d:'');
+ }
+ const many=list.length>1;
+ $('dPrev').hidden=$('dNext').hidden=!many;
+ cnt.textContent=many?`${cur+1} من ${list.length}`:'';
+ cnt.hidden=!many;
+}
+function open(l,i,k){list=l;cur=i;kind=k;show();dlg.showModal();$('dClose').focus()}
+function close(){dlg.close()}
+dlg.addEventListener('close',()=>{stage.innerHTML=''});
+function step(n){cur=(cur+n+list.length)%list.length;show()}
+$('dClose').addEventListener('click',close);
+$('dPrev').addEventListener('click',()=>step(-1));
+$('dNext').addEventListener('click',()=>step(1));
+dlg.addEventListener('click',e=>{if(e.target===stage||e.target.classList.contains('dlg'))close()});
+dlg.addEventListener('keydown',e=>{if(list.length<2)return;if(e.key==='ArrowLeft')step(1);if(e.key==='ArrowRight')step(-1)});
+let sx=null;
+stage.addEventListener('touchstart',e=>{sx=e.touches[0].clientX},{passive:true});
+stage.addEventListener('touchend',e=>{if(sx===null||kind==='v')return;const dx=e.changedTouches[0].clientX-sx;if(Math.abs(dx)>50)step(dx<0?-1:1);sx=null});
+document.addEventListener('click',e=>{
+ const z=e.target.closest('[data-g]');if(z){open({d:designs,p:photos,s:story}[z.dataset.g],+z.dataset.i,'i');return}
+ const v=e.target.closest('[data-v]');if(v&&framed){const it=videos[+v.dataset.v];const a=document.createElement('a');a.href='https://youtu.be/'+it.id;a.target='_blank';a.rel='noopener';a.click();return}
+ if(v){const i=+v.dataset.v;i===3?open([videos[3]],0,'v'):open(videos.slice(0,3),i,'v')}
+});
+
+/* highlight nav */
+const links=[...document.querySelectorAll('nav a')];
+const obs=new IntersectionObserver(es=>{es.forEach(en=>{if(en.isIntersecting)links.forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+en.target.id))})},{rootMargin:'-45% 0px -50% 0px'});
+document.querySelectorAll('section.s').forEach(s=>obs.observe(s));
+}
+</script>
+</body>
+</html>
