@@ -275,7 +275,7 @@ function intro() {
 
 intro(); tilt(); cursorAndMagnet();
 // WebGL hero light: lazy, skipped for reduced motion / review mode / save-data
-if (!reduce && !isReview() && !(navigator.connection && navigator.connection.saveData)) {
+if (!reduce && !isReview() && innerWidth >= 900 && !(navigator.connection && navigator.connection.saveData)) {
   (window.requestIdleCallback || ((f) => setTimeout(f, 800)))(() => initGL($('#gl')));
 }
 addEventListener('load', () => { ScrollTrigger.refresh(); if (location.hash.length > 1) { try { document.querySelector(location.hash)?.scrollIntoView(); } catch {} } }); // pin spacers shift anchors: re-align
