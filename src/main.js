@@ -16,6 +16,11 @@ const isReview = () => root.classList.contains('review');
 
 /* ====================== RENDER ====================== */
 $('#aboutText').textContent = about;
+// Portrait: shown only when the student has consented (SITE.PORTRAIT_CONSENT) AND the file is shipped (PORTRAIT=1 at deploy).
+if (SITE.PORTRAIT_CONSENT) {
+  $('.about-art').innerHTML = '<img class="portrait" src="img/hussain.webp" alt="حسين عادل الحسن" width="900" height="1125" loading="lazy" decoding="async"><p class="sig-name">حسين</p>';
+  $('.about-art').removeAttribute('aria-hidden');
+}
 
 $('#designCases').innerHTML = designs.map((d, i) => `
  <article class="case" data-reveal style="--tint:${d.tint}">

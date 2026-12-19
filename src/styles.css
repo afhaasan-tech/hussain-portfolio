@@ -417,3 +417,6 @@ html.review .cursor{display:none}
 .th-player{max-height:calc(100dvh - 230px)}
 .brand-t b{white-space:nowrap}
 @media(max-width:520px){.brand-t b{font-size:1rem}.bar{gap:10px}.bar-actions{gap:6px}.btn.sm{width:42px}}
+.portrait{width:min(100%,380px);margin-inline:auto;filter:drop-shadow(0 30px 40px #000a);position:relative;z-index:1}
+.about-art:has(.portrait)::before{content:"";position:absolute;inset:8% 4% 18%;background:radial-gradient(circle at 50% 40%,#ff5a1f66,transparent 62%);z-index:0}
+.about-art .portrait+.sig-name{margin-top:-60px;z-index:2}

@@ -12,6 +12,7 @@ run(`git clone --branch gh-pages --single-branch ${url} "${tmp}"`);
 for (const f of fs.readdirSync(tmp)) if (f !== '.git') fs.rmSync(path.join(tmp, f), { recursive: true, force: true });
 fs.cpSync('dist', tmp, { recursive: true });
 fs.writeFileSync(path.join(tmp, '.nojekyll'), '');
+if (process.env.PORTRAIT === '1') fs.copyFileSync('private/hussain.webp', path.join(tmp, 'img/hussain.webp')); // only with consent
 run('git add -A', { cwd: tmp });
 try { run(`git commit -m "نشر النسخة الجديدة: الكويت بعدسة حسين (Director's Cut)"`, { cwd: tmp }); run('git push origin gh-pages', { cwd: tmp }); }
 catch { console.log('nothing to publish'); }
