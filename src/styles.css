@@ -420,3 +420,4 @@ html.review .cursor{display:none}
 .portrait{width:min(100%,380px);margin-inline:auto;filter:drop-shadow(0 30px 40px #000a);position:relative;z-index:1}
 .about-art:has(.portrait)::before{content:"";position:absolute;inset:8% 4% 18%;background:radial-gradient(circle at 50% 40%,#ff5a1f66,transparent 62%);z-index:0}
 .about-art .portrait+.sig-name{margin-top:-60px;z-index:2}
+.portrait{-webkit-mask-image:linear-gradient(#000 72%,transparent);mask-image:linear-gradient(#000 72%,transparent)}

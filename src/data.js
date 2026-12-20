@@ -12,7 +12,7 @@ export const SITE = {
   year: 2026,
   channel: 'https://www.youtube.com/@HussainAlhasann',
   // Flip to true ONLY after the student confirms he agrees to publish his portrait publicly.
-  PORTRAIT_CONSENT: false,
+  PORTRAIT_CONSENT: true, // consent confirmed by the user (WhatsApp, Dec 2026)
 };
 
 export const img = (name) => ({ name, ...meta[name] });
