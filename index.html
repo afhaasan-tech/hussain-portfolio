@@ -99,23 +99,23 @@ p{margin:0}
 .hero-bg{position:absolute;inset:-6% 0 0;z-index:-3;background:url(img/p-opera-s.webp) center 30%/cover no-repeat;opacity:.22;filter:grayscale(.35) contrast(1.1);transform:translate3d(0,var(--py,0),0) scale(1.08)}
 .hero::before{content:"";position:absolute;inset:0;z-index:-2;background:radial-gradient(60% 55% at 28% 60%,rgba(216,176,106,.28),transparent 70%),linear-gradient(180deg,rgba(13,15,21,.55) 0%,rgba(13,15,21,.2) 40%,var(--ink) 96%)}
 .hero-grid{width:var(--wrap);margin-inline:auto;min-height:100svh;display:grid;grid-template-columns:1.05fr .95fr;align-items:end;gap:2rem;padding-top:calc(var(--hh,4.25rem) + 1.5rem)}
-.hero-txt{align-self:center;padding-bottom:4rem;transform:translate3d(0,var(--ty,0),0);opacity:var(--to,1)}
+.hero-txt{align-self:center;padding-bottom:3rem;transform:translate3d(0,var(--ty,0),0);opacity:var(--to,1)}
 .eyebrow{display:inline-flex;align-items:center;gap:.6rem;font-size:.85rem;color:var(--sand2);letter-spacing:.04em;margin-bottom:1.1rem}
 .eyebrow::before{content:"";width:2.2rem;height:1px;background:var(--sand)}
-.hero h1{font-size:clamp(2.6rem,6.4vw,5.6rem);line-height:1.12;letter-spacing:-.01em}
+.hero h1{font-size:clamp(2.4rem,min(5.4vw,11vh),5rem);line-height:1.12;letter-spacing:-.01em}
 .hero h1 em{font-style:normal;color:var(--sand)}
-.who{margin-top:1.4rem;font-size:clamp(1.15rem,2vw,1.45rem);font-weight:500}
+.who{margin-top:1.1rem;font-size:clamp(1.05rem,1.6vw,1.3rem);font-weight:500}
 .who small{display:block;font-size:.95rem;color:var(--mute-d);font-weight:400;margin-top:.15rem}
-.sup{margin-top:1.5rem;display:inline-block;padding:.7rem 1.1rem;border:1px solid rgba(216,176,106,.38);border-radius:14px;font-size:.92rem;color:#ece4d4;background:rgba(13,15,21,.35)}
+.sup{margin-top:1.2rem;display:inline-block;padding:.7rem 1.1rem;border:1px solid rgba(216,176,106,.38);border-radius:14px;font-size:.92rem;color:#ece4d4;background:rgba(13,15,21,.35)}
 .sup b{color:var(--sand2);font-weight:500}
-.ctas{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:1.8rem}
+.ctas{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:1.4rem}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:.55rem;min-height:3.25rem;padding:0 1.5rem;border-radius:999px;font-weight:700;text-decoration:none;border:1px solid transparent;transition:transform .3s var(--ease),background .3s,border-color .3s}
 .btn svg{width:1.15rem;height:1.15rem}
 .btn-gold{background:var(--sand);color:var(--ink);border:0}
 .btn-gold:hover{background:var(--sand2);transform:translateY(-2px)}
 .btn-ghost{border-color:rgba(246,241,231,.35);color:var(--ivory);background:transparent}
 .btn-ghost:hover{border-color:var(--sand);color:var(--sand2)}
-.hero-art{position:relative;align-self:end;justify-self:center;width:min(100%,560px);transform:translate3d(0,var(--ay,0),0)}
+.hero-art{position:relative;align-self:end;justify-self:center;width:min(100%,520px,72vh);transform:translate3d(0,var(--ay,0),0)}
 .word{position:absolute;inset-inline:-12% -12%;top:14%;z-index:-1;font-family:var(--disp);font-weight:700;font-size:clamp(5rem,15vw,13rem);line-height:1;text-align:center;color:transparent;-webkit-text-stroke:1.4px rgba(216,176,106,.33);white-space:nowrap;user-select:none;pointer-events:none}
 .emblem{position:absolute;width:118%;inset-inline-start:-9%;top:-6%;z-index:-1;color:var(--sand);opacity:.2;animation:spin 90s linear infinite}
 @keyframes spin{to{transform:rotate(360deg)}}
@@ -755,8 +755,8 @@ document.addEventListener('error',function(e){
 
 /* ---- font size ---- */
 var sizes=[87.5,100,112.5,125,140],fi=1;
-try{var sv=+localStorage.getItem('fs');if(sizes.indexOf(sv)>-1)fi=sizes.indexOf(sv)}catch(e){}
-function setFs(){root.style.fontSize=sizes[fi]+'%';try{localStorage.setItem('fs',sizes[fi])}catch(e){}}
+try{localStorage.removeItem('fs');var sv=+sessionStorage.getItem('fs');if(sizes.indexOf(sv)>-1)fi=sizes.indexOf(sv)}catch(e){}
+function setFs(){root.style.fontSize=sizes[fi]+'%';try{sessionStorage.setItem('fs',sizes[fi])}catch(e){}}
 if(fi!==1)setFs();
 var topEl=document.querySelector('.top'),navUl=document.querySelector('.nav ul');
 function fitNav(){topEl.classList.remove('narrow');var t=0;[].forEach.call(navUl.children,function(li){t+=li.offsetWidth+3});if(t>navUl.parentNode.clientWidth)topEl.classList.add('narrow');var h=topEl.offsetHeight;root.style.scrollPaddingTop=(h+16)+'px';root.style.setProperty('--hh',h+'px')}
