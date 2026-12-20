@@ -368,7 +368,7 @@ img.failed{display:none}
 @media (max-width:900px){.credit{position:static;text-align:center;padding:0 1rem 5rem}}
 
 /* ---------- pages ---------- */
-.cards{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:1.2rem}
+.cards{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1.2rem}
 .card-s{position:relative;display:flex;flex-direction:column;justify-content:flex-end;min-height:15rem;padding:1.2rem;border-radius:1.2rem;overflow:hidden;color:var(--ivory);text-decoration:none;background:var(--ink);isolation:isolate;transition:transform .5s var(--ease)}
 .card-s:hover{transform:translateY(-4px)}
 .cs-img{position:absolute;inset:0;z-index:-1}
@@ -419,6 +419,40 @@ img.failed{display:none}
 #vVoice[aria-pressed="true"]{border-color:var(--sand);color:var(--sand2)}
 @media (max-width:600px){.guide{padding:.5rem .7rem}.g-av{width:3.4rem;height:4rem;margin-top:-1.4rem}.g-note{display:none}.g-body p{font-size:.85rem}}
 @media (prefers-reduced-motion:reduce){.stage>*{animation:none!important}}
+
+.nav .n{display:inline-grid;place-items:center;width:1.35rem;height:1.35rem;margin-inline-end:.4rem;border-radius:50%;border:1px solid currentColor;font-size:.7rem;opacity:.8}
+.nav a{font-size:.95rem}
+.subnav{border-top:1px solid var(--line-d);overflow-x:auto;scrollbar-width:none}
+.subnav::-webkit-scrollbar{display:none}
+.subnav ul{list-style:none;margin:0 auto;padding:.3rem 1.25rem;display:flex;gap:.2rem;width:max-content;min-width:0}
+.subnav a{display:block;padding:.4rem .8rem;border-radius:999px;font-size:.85rem;text-decoration:none;color:#ddd6ca;white-space:nowrap}
+.subnav a:hover,.subnav a.on{background:rgba(216,176,106,.16);color:var(--sand2)}
+.me{padding:5rem 0 4rem}
+.me-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:3rem;align-items:start}
+.me-lead{font-size:1.25rem;color:var(--text);margin-bottom:1rem}
+.me p{color:#3a362f;font-size:1.05rem}
+.me a{color:var(--sand-d);font-weight:500}
+.me .facts{grid-template-columns:1fr 1fr;margin:0;border-top:0;padding:1.4rem;background:var(--paper);border-radius:1.2rem}
+.next-step{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:3rem}
+.btn-ghost-d{border:1px solid var(--line);color:var(--text)}
+.btn-ghost-d:hover{border-color:var(--sand-d)}
+.brief{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;margin:-1.5rem 0 3rem;background:var(--line);border:1px solid var(--line);border-radius:1rem;overflow:hidden}
+.brief div{background:var(--ivory);padding:.9rem 1rem}
+#photo .brief div{background:var(--paper)}
+.dark .brief,#bread .brief{background:var(--line-d);border-color:var(--line-d)}
+.dark .brief div,#bread .brief div{background:var(--ink2)}
+.brief dt{font-size:.78rem;color:var(--sand-d);font-weight:500}
+.dark .brief dt,#bread .brief dt{color:var(--sand)}
+.brief dd{margin:0;font-size:.92rem}
+.rubric{margin-top:3rem;padding:1.6rem;border-radius:1.2rem;background:var(--paper)}
+.rubric h3{font-size:1.2rem;margin-bottom:.8rem}
+.rubric ul{list-style:none;margin:0;padding:0;display:grid;gap:.5rem}
+.rubric li{display:flex;flex-wrap:wrap;gap:.2rem .8rem;padding-bottom:.5rem;border-bottom:1px solid var(--line)}
+.rubric li b{min-width:11rem}
+.rubric a{color:var(--sand-d);font-weight:500}
+.rubric span{color:var(--mute)}
+@media (max-width:900px){.me-grid{grid-template-columns:1fr}.brief{grid-template-columns:1fr 1fr}}
+@media (max-width:480px){.brief{grid-template-columns:1fr}.me .facts{grid-template-columns:1fr}}
 /* ---------- review mode ---------- */
 .rev-btn{display:inline-flex;align-items:center;gap:.45rem;min-height:2.75rem;padding:0 .95rem;border-radius:999px;border:1px solid var(--line-d);background:none;font-size:.88rem}
 .rev-btn svg{width:1.1rem;height:1.1rem;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
@@ -463,13 +497,9 @@ html.review .cursor,html.lock .cursor{display:none}
   <a class="brand" href="#top" aria-label="حسين عادل الحسن، العودة إلى البداية"><svg class="logo" viewBox="0 0 100 100" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="4"><rect x="21" y="21" width="58" height="58"/><rect x="21" y="21" width="58" height="58" transform="rotate(45 50 50)"/><circle cx="50" cy="50" r="19"/></g><g stroke="currentColor" stroke-width="3" fill="none" opacity=".9"><path d="M50 31l9 16M66 44l-9 15M60 65l-18-1M42 67l-9-15M34 56l9-15M40 35l18 0"/></g><circle cx="50" cy="50" r="5" fill="currentColor"/></svg><span><b>حسين الحسن</b><small>الكويت بعدسة حسين</small></span></a>
   <nav class="nav" aria-label="أقسام الموقع">
    <ul>
-    <li><a href="#design">التصميم</a></li>
-    <li><a href="#photo">التصوير</a></li>
-    <li><a href="#bread">رحلة الخبز</a></li>
-    <li><a href="#video">الفيديو</a></li>
-    <li><a href="#ai">الذكاء الاصطناعي</a></li>
-    <li><a href="#journey">مهاراتي</a></li>
-    <li><a href="#about">من أنا</a></li>
+    <li><a href="#top" data-group="home"><span class="n">1</span>منو أنا</a></li>
+    <li><a href="#journey" data-group="journey"><span class="n">2</span>مهاراتي</a></li>
+    <li><a href="#work" data-group="work"><span class="n">3</span>شنو سويت</a></li>
    </ul>
   </nav>
   <div class="tools">
@@ -481,6 +511,16 @@ html.review .cursor,html.lock .cursor{display:none}
    <button type="button" class="dir-btn" data-director aria-label="المعرض السينمائي: عرض تلقائي لكل الأعمال"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5l12 7-12 7z"/></svg><span>المعرض السينمائي</span></button>
   </div>
  </div>
+ <nav class="subnav" id="subnav" aria-label="مشاريع شنو سويت" hidden>
+  <ul>
+   <li><a href="#work">كل المشاريع</a></li>
+   <li><a href="#design">التصميم</a></li>
+   <li><a href="#photo">التصوير</a></li>
+   <li><a href="#bread">رحلة الخبز</a></li>
+   <li><a href="#video">الفيديو</a></li>
+   <li><a href="#ai">الذكاء الاصطناعي</a></li>
+  </ul>
+ </nav>
  <div class="sbar" aria-hidden="true"><i id="sbar"></i></div>
 </header>
 
@@ -505,13 +545,13 @@ html.review .cursor,html.lock .cursor{display:none}
  <div class="hero-bg" aria-hidden="true"></div>
  <div class="hero-grid">
   <div class="hero-txt">
-   <p class="eyebrow">ملف أعمال إبداعي · 2026</p>
+   <p class="eyebrow">01 · منو أنا · ملف أعمال 2026</p>
    <h1 id="h-hero">الكويت<br><em>بعدسة حسين</em></h1>
    <p class="who">حسين عادل الحسن<small>طالب إعلام، تخصص علاقات عامة</small></p>
    <p class="sup">جامعة الكويت · مقرر مهارات الوسائط الرقمية · بإشراف <b>الدكتور أحمد الشهاب</b></p>
    <div class="ctas">
     <button type="button" class="btn btn-gold" data-director><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5l12 7-12 7z"/></svg>شاهد المعرض السينمائي</button>
-    <a class="btn btn-ghost" href="#sections">تصفّح الأقسام</a>
+    <a class="btn btn-ghost" href="#work">شنو سويت</a>
    </div>
   </div>
   <div class="hero-art">
@@ -522,7 +562,7 @@ html.review .cursor,html.lock .cursor{display:none}
    <p class="sig"><b>18 عملاً</b>في خمسة مجالات إبداعية</p>
   </div>
  </div>
- <a class="cue" href="#sections"><i aria-hidden="true"></i>اكتشف الأعمال</a>
+ <a class="cue" href="#about"><i aria-hidden="true"></i>اكتشف الأعمال</a>
  <p class="credit">خلفية الواجهة من تصويري: مركز الشيخ جابر الأحمد الثقافي</p>
 </section>
 
@@ -533,18 +573,49 @@ html.review .cursor,html.lock .cursor{display:none}
    <p class="stat"><b>4</b><span>فيديوهات</span></p>
    <p class="stat"><b>4</b><span>ساعات لإنتاج «آخر زيارة»</span></p>
   </div>
-  <section class="sec idx" id="sections" aria-labelledby="h-idx">
-   <div class="wrap">
-    <header class="sec-h rv"><span class="no" aria-hidden="true">00</span><h2 id="h-idx">الأقسام</h2><p class="lede">اختر قسماً لمشاهدة أعماله، أو شاهد كل شيء في المعرض السينمائي.</p></header>
-    <ul class="cards rv"><li><a class="card-s" href="#design"><span class="cs-img"><img src="img/d-pottery-s.webp" alt="" loading="lazy" decoding="async"></span><span class="cs-no">01</span><b>التصميم الجرافيكي</b><span class="cs-d">3 تصاميم في Canva</span></a></li><li><a class="card-s" href="#photo"><span class="cs-img"><img src="img/p-opera-s.webp" alt="" loading="lazy" decoding="async"></span><span class="cs-no">02</span><b>التصوير الفوتوغرافي</b><span class="cs-d">5 صور من الكويت</span></a></li><li><a class="card-s" href="#bread"><span class="cs-img"><img src="img/p-bake3-s.webp" alt="" loading="lazy" decoding="async"></span><span class="cs-no">03</span><b>رحلة الخبز</b><span class="cs-d">قصة مصوّرة من 6 لقطات</span></a></li><li><a class="card-s" href="#video"><span class="cs-img"><img src="img/cover-v1.webp" alt="" loading="lazy" decoding="async"></span><span class="cs-no">04</span><b>التصوير الفيديوغرافي</b><span class="cs-d">3 فيديوهات</span></a></li><li><a class="card-s" href="#ai"><span class="cs-img"><img src="img/ai-still-door.webp" alt="" loading="lazy" decoding="async"></span><span class="cs-no">05</span><b>الذكاء الاصطناعي</b><span class="cs-d">فيلم «آخر زيارة»</span></a></li><li><a class="card-s" href="#journey"><span class="cs-img"><img src="img/p-tennis-s.webp" alt="" loading="lazy" decoding="async"></span><span class="cs-no">06</span><b>خريطة مهاراتي</b><span class="cs-d">المهارات ودليلها</span></a></li><li><a class="card-s" href="#about"><span class="cs-img"><img src="img/hussain-s.webp" alt="" loading="lazy" decoding="async"></span><span class="cs-no">07</span><b>من أنا</b><span class="cs-d">حسين عادل الحسن</span></a></li></ul>
+  <section class="sec me" id="about" aria-labelledby="h-about">
+   <div class="wrap me-grid">
+    <div class="rv">
+     <header class="sec-h" style="margin-bottom:1.4rem"><span class="no" aria-hidden="true">01</span><h2 id="h-about">منو أنا</h2><p class="lede">About Me</p></header>
+     <p class="me-lead">أنا حسين عادل الحسن، طالب إعلام تخصص علاقات عامة. أحب أن أوثّق الكويت بعدستي: معالمها، وشوارعها في الليل، وناسها في أماكن عملهم مثل المخبز.</p>
+     <p>في هذا المقرر صمّمت في Canva، وصوّرت صوراً فوتوغرافية وقصة مصوّرة، وصنعت فيديوهات قصيرة، وأنتجت فيلماً قصيراً بالذكاء الاصطناعي. أنشر فيديوهاتي على <a href="https://www.youtube.com/@HussainAlhasann" target="_blank" rel="noopener">قناتي في يوتيوب</a>.</p>
+    </div>
+    <ul class="facts rv">
+     <li><span>الجامعة</span><b>جامعة الكويت</b></li>
+     <li><span>التخصص</span><b>إعلام · علاقات عامة</b></li>
+     <li><span>المقرر</span><b>مهارات الوسائط الرقمية</b></li>
+     <li><span>بإشراف</span><b>الدكتور أحمد الشهاب</b></li>
+     <li><span>الأعمال</span><b>18 عملاً في خمسة مجالات</b></li>
+     <li><span>يوتيوب</span><b><a href="https://www.youtube.com/@HussainAlhasann" target="_blank" rel="noopener">@HussainAlhasann</a></b></li>
+    </ul>
    </div>
+   <div class="wrap next-step rv"><a class="btn btn-gold" href="#journey">التالي: مهاراتي</a><a class="btn btn-ghost-d" href="#work">انتقل إلى شنو سويت</a></div>
   </section>
  </div>
 </div>
 
-  <section class="sec page" id="design" aria-labelledby="h-design">
+ 
+ <section class="sec page" id="work" aria-labelledby="h-work">
+  <div class="wrap">
+   <header class="sec-h rv"><span class="no" aria-hidden="true">03</span><h2 id="h-work">شنو سويت</h2><p class="lede">What I Did · أعمالي في المقرر كدراسات حالة. اختر مشروعاً لمشاهدته في صفحته الخاصة.</p></header>
+   <ul class="cards rv"><li><a class="card-s" href="#design"><span class="cs-img"><img src="img/d-pottery-s.webp" alt="" loading="lazy" decoding="async"></span><span class="cs-no">3.1</span><b>التصميم الجرافيكي</b><span class="cs-d">3 تصاميم في Canva</span></a></li><li><a class="card-s" href="#photo"><span class="cs-img"><img src="img/p-opera-s.webp" alt="" loading="lazy" decoding="async"></span><span class="cs-no">3.2</span><b>التصوير الفوتوغرافي</b><span class="cs-d">5 صور من الكويت</span></a></li><li><a class="card-s" href="#bread"><span class="cs-img"><img src="img/p-bake3-s.webp" alt="" loading="lazy" decoding="async"></span><span class="cs-no">3.3</span><b>رحلة الخبز</b><span class="cs-d">قصة مصوّرة من 6 لقطات</span></a></li><li><a class="card-s" href="#video"><span class="cs-img"><img src="img/cover-v1.webp" alt="" loading="lazy" decoding="async"></span><span class="cs-no">3.4</span><b>التصوير الفيديوغرافي</b><span class="cs-d">3 فيديوهات</span></a></li><li><a class="card-s" href="#ai"><span class="cs-img"><img src="img/ai-still-door.webp" alt="" loading="lazy" decoding="async"></span><span class="cs-no">3.5</span><b>الذكاء الاصطناعي</b><span class="cs-d">فيلم «آخر زيارة»</span></a></li></ul>
+   <aside class="rubric rv" aria-labelledby="h-rub">
+    <h3 id="h-rub">متطلبات التكليف في هذا الموقع</h3>
+    <ul>
+     <li><b>التصميم الجرافيكي</b><a href="#design">3 تصاميم في Canva</a></li>
+     <li><b>التصوير الفوتوغرافي</b><a href="#photo">5 صور</a> + <a href="#bread">قصة رحلة الخبز</a></li>
+     <li><b>التصوير الفيديوغرافي</b><a href="#video">3 فيديوهات تعمل داخل الموقع</a></li>
+     <li><b>الذكاء الاصطناعي</b><a href="#ai">فيلم «آخر زيارة»</a></li>
+     <li><b>سهولة التنقل</b><span>قائمة ثابتة، وصفحة لكل قسم، ووضع المراجعة</span></li>
+     <li><b>الروابط والوسائط</b><span>رابط عام بلا تسجيل دخول، وكل الصور والفيديوهات مختبرة</span></li>
+    </ul>
+   </aside>
+  </div>
+ </section>
+ <section class="sec page" id="design" aria-labelledby="h-design">
    <div class="wrap">
-    <header class="sec-h rv"><span class="no" aria-hidden="true">01</span><h2 id="h-design">التصميم الجرافيكي</h2><p class="lede">ثلاثة تصاميم أنجزتها في Canva، لكلٍّ منها هدف وجمهور ورسالة. تُعرض التصاميم كاملة كما صُمّمت، واضغط على أي تصميم لمشاهدته بالحجم الكامل.</p></header>
+    <header class="sec-h rv"><span class="no" aria-hidden="true">3.1</span><h2 id="h-design">التصميم الجرافيكي</h2><p class="lede">ثلاثة تصاميم أنجزتها في Canva، لكلٍّ منها هدف وجمهور ورسالة. تُعرض التصاميم كاملة كما صُمّمت، واضغط على أي تصميم لمشاهدته بالحجم الكامل.</p></header>
+   <dl class="brief rv"><div><dt>الهدف</dt><dd>مواد إعلامية لجمهور محدد: إعلان فعالية، وخبر رياضي، وتهنئة.</dd></div><div><dt>دوري</dt><dd>الفكرة والتصميم كاملاً.</dd></div><div><dt>الأداة</dt><dd>Canva</dd></div><div><dt>الناتج</dt><dd>3 تصاميم منشورة هنا بأبعادها الأصلية.</dd></div></dl>
     
   <article class="case" id="d-pottery">
    <a class="case-art zoomable" href="img/d-pottery.webp" data-set="design" data-i="0" aria-label="عرض التصميم كاملاً: دورة تدريبية في فن الخزف">
@@ -596,7 +667,8 @@ html.review .cursor,html.lock .cursor{display:none}
 
  <section class="sec page" id="photo" aria-labelledby="h-photo">
   <div class="wrap">
-   <header class="sec-h rv"><span class="no" aria-hidden="true">02</span><h2 id="h-photo">التصوير الفوتوغرافي</h2><p class="lede">معالم الكويت ولحظات من حياتها اليومية. الوصف تحت كل صورة بكلماتي، مع الأسلوب الذي اعتمدت عليه في التصوير.</p></header>
+   <header class="sec-h rv"><span class="no" aria-hidden="true">3.2</span><h2 id="h-photo">التصوير الفوتوغرافي</h2><p class="lede">معالم الكويت ولحظات من حياتها اليومية. الوصف تحت كل صورة بكلماتي، مع الأسلوب الذي اعتمدت عليه في التصوير.</p></header>
+   <dl class="brief rv"><div><dt>الهدف</dt><dd>توثيق معالم الكويت ولحظاتها بأسلوب فني.</dd></div><div><dt>دوري</dt><dd>التصوير واختيار الزاوية والتكوين، وكتابة الوصف.</dd></div><div><dt>الأساليب</dt><dd>قاعدة الأثلاث، والتماثل، والمساحة السلبية، والتصوير الليلي.</dd></div><div><dt>الناتج</dt><dd>5 صور.</dd></div></dl>
    <div class="gal">
    <figure class="ph" id="p-opera">
     <a class="zoomable" href="img/p-opera.webp" data-set="photo" data-i="0" aria-label="تكبير الصورة: مركز الشيخ جابر الأحمد الثقافي">
@@ -634,7 +706,8 @@ html.review .cursor,html.lock .cursor{display:none}
 
  <section class="sec page" id="bread" aria-labelledby="h-bread">
   <div class="wrap">
-   <header class="sec-h rv"><span class="no" aria-hidden="true">03</span><h2 id="h-bread">رحلة الخبز</h2><p class="lede">قصة مصوّرة من ست لقطات في مخبز جمعية النزهة، تتبع الرغيف من العجين حتى يد الزبون. مرّر للأسفل لتعيش الرحلة خطوة بخطوة.</p><a class="skip-story" href="#video">تخطَّ القصة إلى الفيديو</a></header>
+   <header class="sec-h rv"><span class="no" aria-hidden="true">3.3</span><h2 id="h-bread">رحلة الخبز</h2><p class="lede">قصة مصوّرة من ست لقطات في مخبز جمعية النزهة، تتبع الرغيف من العجين حتى يد الزبون. مرّر للأسفل لتعيش الرحلة خطوة بخطوة.</p><a class="skip-story" href="#video">تخطَّ القصة إلى الفيديو</a></header>
+   <dl class="brief rv"><div><dt>الهدف</dt><dd>سرد قصة كاملة بالصور فقط.</dd></div><div><dt>دوري</dt><dd>التصوير وترتيب اللقطات وكتابة التعليقات.</dd></div><div><dt>المكان</dt><dd>مخبز جمعية النزهة.</dd></div><div><dt>الناتج</dt><dd>قصة من 6 لقطات.</dd></div></dl>
    <div class="story">
     <div class="stack" aria-hidden="true"><div class="stk on" data-i="0"><img src="img/p-bake0-s.webp" srcset="img/p-bake0-s.webp 600w, img/p-bake0.webp 1152w" sizes="45vw" width="600" height="720" alt="" decoding="async" loading="lazy"></div><div class="stk" data-i="1"><img src="img/p-bake00-s.webp" srcset="img/p-bake00-s.webp 540w, img/p-bake00.webp 1200w" sizes="45vw" width="540" height="720" alt="" decoding="async" loading="lazy"></div><div class="stk" data-i="2"><img src="img/p-bake1-s.webp" srcset="img/p-bake1-s.webp 540w, img/p-bake1.webp 1200w" sizes="45vw" width="540" height="720" alt="" decoding="async" loading="lazy"></div><div class="stk" data-i="3"><img src="img/p-bake2-s.webp" srcset="img/p-bake2-s.webp 540w, img/p-bake2.webp 1200w" sizes="45vw" width="540" height="720" alt="" decoding="async" loading="lazy"></div><div class="stk" data-i="4"><img src="img/p-bake3-s.webp" srcset="img/p-bake3-s.webp 540w, img/p-bake3.webp 1200w" sizes="45vw" width="540" height="720" alt="" decoding="async" loading="lazy"></div><div class="stk" data-i="5"><img src="img/p-bake4-s.webp" srcset="img/p-bake4-s.webp 621w, img/p-bake4.webp 1380w" sizes="45vw" width="621" height="720" alt="" decoding="async" loading="lazy"></div></div>
     <ol class="beats">
@@ -669,7 +742,8 @@ html.review .cursor,html.lock .cursor{display:none}
 
  <section class="sec dark page" id="video" aria-labelledby="h-video">
   <div class="wrap">
-   <header class="sec-h rv"><span class="no" aria-hidden="true">04</span><h2 id="h-video">التصوير الفيديوغرافي</h2><p class="lede">ثلاثة أنماط صحفية صوّرتها وعدّلتها: مقابلة، واستطلاع رأي، ولقطات مساندة. الأغلفة لقطات حقيقية من الفيديوهات نفسها، واضغط على أي فيديو لتشغيله هنا.</p></header>
+   <header class="sec-h rv"><span class="no" aria-hidden="true">3.4</span><h2 id="h-video">التصوير الفيديوغرافي</h2><p class="lede">ثلاثة أنماط صحفية صوّرتها وعدّلتها: مقابلة، واستطلاع رأي، ولقطات مساندة. الأغلفة لقطات حقيقية من الفيديوهات نفسها، واضغط على أي فيديو لتشغيله هنا.</p></header>
+   <dl class="brief rv"><div><dt>الهدف</dt><dd>إنتاج ثلاثة أنماط صحفية قصيرة.</dd></div><div><dt>دوري</dt><dd>التصوير والمونتاج.</dd></div><div><dt>المنصة</dt><dd>يوتيوب شورتس.</dd></div><div><dt>الناتج</dt><dd>3 فيديوهات: مقابلة، واستطلاع رأي، ولقطات مساندة.</dd></div></dl>
    <div class="posters">
    <article class="poster" id="v-1">
     <a class="play-link" href="https://youtube.com/shorts/Y2uDfe5nXrA" data-video="0" target="_blank" rel="noopener" aria-label="تشغيل: مقابلة مع لاعب فنون قتالية">
@@ -705,7 +779,8 @@ html.review .cursor,html.lock .cursor{display:none}
 
  <section class="sec dark page" id="ai" aria-labelledby="h-ai">
   <div class="wrap">
-   <header class="sec-h rv"><span class="no" aria-hidden="true">05</span><h2 id="h-ai">الذكاء الاصطناعي</h2><p class="lede">العمل الأبرز في ملفي: فيلم قصير صنعته بأدوات الذكاء الاصطناعي.</p></header>
+   <header class="sec-h rv"><span class="no" aria-hidden="true">3.5</span><h2 id="h-ai">الذكاء الاصطناعي</h2><p class="lede">العمل الأبرز في ملفي: فيلم قصير صنعته بأدوات الذكاء الاصطناعي.</p></header>
+   <dl class="brief rv"><div><dt>الهدف</dt><dd>فيلم قصير درامي بأدوات الذكاء الاصطناعي.</dd></div><div><dt>الأداة</dt><dd>أدوات الذكاء الاصطناعي التوليدي.</dd></div><div><dt>وقت الإنتاج</dt><dd>4 ساعات.</dd></div><div><dt>الناتج</dt><dd>فيلم «آخر زيارة»، مدته 1:31.</dd></div></dl>
    <a class="film rv play-link-ai" href="https://youtu.be/epPrxvVuJ-k" data-ai target="_blank" rel="noopener" aria-label="تشغيل فيلم آخر زيارة">
     <img src="img/ai-still-door.webp" width="1298" height="638" alt="مشهد من فيلم آخر زيارة: شاب يقف ليلاً أمام باب بيت قديم" loading="lazy" decoding="async">
     <span class="pbtn" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5l12 7-12 7z"/></svg></span>
@@ -730,7 +805,7 @@ html.review .cursor,html.lock .cursor{display:none}
 
  <section class="sec page" id="journey" aria-labelledby="h-journey">
   <div class="wrap">
-   <header class="sec-h rv"><span class="no" aria-hidden="true">06</span><h2 id="h-journey">خريطة مهاراتي</h2><p class="lede">المهارات التي استخدمتها في أعمالي خلال المقرر، وكل مهارة مرتبطة بالعمل الذي يُثبتها. اختر مهارة لترى الدليل عليها.</p></header>
+   <header class="sec-h rv"><span class="no" aria-hidden="true">02</span><h2 id="h-journey">مهاراتي</h2><p class="lede">My Skills · المهارات التي استخدمتها في أعمالي خلال المقرر، وكل مهارة مرتبطة بالعمل الذي يُثبتها. اختر مهارة لترى الدليل عليها.</p></header>
    <div class="tl rv"><div class="tl-stop"><span class="tl-dot" aria-hidden="true"></span><h3>التصميم</h3><ul><li><button type="button" class="chip" data-k="0" aria-pressed="false">ترتيب المعلومات</button></li><li><button type="button" class="chip" data-k="1" aria-pressed="false">العنوان والصورة</button></li></ul></div><div class="tl-stop"><span class="tl-dot" aria-hidden="true"></span><h3>التصوير</h3><ul><li><button type="button" class="chip" data-k="2" aria-pressed="false">قاعدة الأثلاث</button></li><li><button type="button" class="chip" data-k="3" aria-pressed="false">المساحة السلبية</button></li><li><button type="button" class="chip" data-k="4" aria-pressed="false">التماثل والزاوية المنخفضة</button></li><li><button type="button" class="chip" data-k="5" aria-pressed="false">التصوير الليلي</button></li></ul></div><div class="tl-stop"><span class="tl-dot" aria-hidden="true"></span><h3>القصة المصوّرة</h3><ul><li><button type="button" class="chip" data-k="6" aria-pressed="false">السرد البصري المتسلسل</button></li></ul></div><div class="tl-stop"><span class="tl-dot" aria-hidden="true"></span><h3>الفيديو</h3><ul><li><button type="button" class="chip" data-k="7" aria-pressed="false">المقابلة والاستطلاع</button></li><li><button type="button" class="chip" data-k="8" aria-pressed="false">لقطات B-roll</button></li></ul></div><div class="tl-stop"><span class="tl-dot" aria-hidden="true"></span><h3>الذكاء الاصطناعي</h3><ul><li><button type="button" class="chip" data-k="9" aria-pressed="false">إخراج فيلم قصير</button></li></ul></div></div>
    <div class="proof rv" id="proof" aria-live="polite">
     <img id="pfImg" src="img/d-pottery-s.webp" width="400" height="500" alt="" loading="lazy" decoding="async">
@@ -744,22 +819,6 @@ html.review .cursor,html.lock .cursor{display:none}
   </div>
  </section>
 
- <section class="sec page" id="about" aria-labelledby="h-about">
-  <div class="wrap about">
-   <div class="about-pic rv"><img src="img/hussain-s.webp" width="560" height="663" alt="" loading="lazy" decoding="async"></div>
-   <div class="rv">
-    <header class="sec-h" style="margin-bottom:1.5rem"><span class="no" aria-hidden="true">07</span><h2 id="h-about">من أنا</h2></header>
-    <p>أنا حسين عادل الحسن، طالب إعلام تخصص علاقات عامة. أحب أن أوثّق الكويت بعدستي: معالمها، وشوارعها في الليل، وناسها في أماكن عملهم مثل المخبز.</p>
-    <p>في هذا المقرر صمّمت في Canva، وصوّرت بالكاميرا، وصنعت فيديوهات قصيرة، وأنتجت فيلماً قصيراً بالذكاء الاصطناعي. أنشر فيديوهاتي على <a href="https://www.youtube.com/@HussainAlhasann" target="_blank" rel="noopener">قناتي في يوتيوب</a>.</p>
-    <ul class="facts">
-     <li><span>الجامعة</span><b>جامعة الكويت</b></li>
-     <li><span>التخصص</span><b>إعلام · علاقات عامة</b></li>
-     <li><span>المقرر</span><b>مهارات الوسائط الرقمية</b></li>
-     <li><span>بإشراف</span><b>الدكتور أحمد الشهاب</b></li>
-    </ul>
-   </div>
-  </div>
- </section>
 </main>
 
 <footer>
@@ -850,15 +909,16 @@ if(!reduce&&matchMedia('(pointer:fine)').matches){document.querySelectorAll('.bt
 var links=[].slice.call(document.querySelectorAll('.nav a'));
 
 /* ---- pages (hash router) ---- */
-var pages=[].slice.call(document.querySelectorAll('.page')),order=['home','design','photo','bread','video','ai','journey','about'];
-var ptitle={home:'الرئيسية',design:'التصميم الجرافيكي',photo:'التصوير الفوتوغرافي',bread:'رحلة الخبز',video:'التصوير الفيديوغرافي',ai:'الذكاء الاصطناعي',journey:'خريطة مهاراتي',about:'من أنا'};
+var pages=[].slice.call(document.querySelectorAll('.page')),order=['home','journey','work','design','photo','bread','video','ai'];
+var ptitle={home:'منو أنا',journey:'مهاراتي',work:'شنو سويت',design:'التصميم الجرافيكي',photo:'التصوير الفوتوغرافي',bread:'رحلة الخبز',video:'التصوير الفيديوغرافي',ai:'الذكاء الاصطناعي'};
+var workIds=['design','photo','bread','video','ai'],subnav=$('subnav'),subLinks=[].slice.call(subnav.querySelectorAll('a'));
 root.classList.add('paged');
 pages.forEach(function(pg){if(pg.id==='home')return;var k=order.indexOf(pg.id),w=pg.querySelector('.wrap');if(!w)return;
  var nav=document.createElement('nav');nav.className='pager';nav.setAttribute('aria-label','التنقل بين الأقسام');
  var pv=order[k-1],nx=order[k+1];
  function mk(id,lab,cls){var a=document.createElement('a');a.href=id==='home'?'#top':'#'+id;if(cls)a.className=cls;var sm=document.createElement('small');sm.textContent=lab;var b=document.createElement('b');b.textContent=ptitle[id];a.appendChild(sm);a.appendChild(b);return a}
- if(pv)nav.appendChild(mk(pv,'القسم السابق'));
- nav.appendChild(mk(nx||'home',nx?'القسم التالي':'العودة إلى','nx'));
+ if(pv)nav.appendChild(mk(pv,'السابق'));
+ if(pg.id==='ai')nav.appendChild(mk('work','العودة إلى','nx'));else nav.appendChild(mk(nx||'home',nx?'التالي':'العودة إلى','nx'));
  w.appendChild(nav)});
 var curPage=null;
 function route(){
@@ -867,7 +927,9 @@ function route(){
  if(!pg)pg=$('home');
  var changed=pg!==curPage;
  pages.forEach(function(p){p.classList.toggle('on',p===pg)});curPage=pg;
- links.forEach(function(l){var on=l.getAttribute('href')==='#'+pg.id;l.classList.toggle('on',on);if(on)l.setAttribute('aria-current','page');else l.removeAttribute('aria-current')});
+ var grp=workIds.indexOf(pg.id)>-1||pg.id==='work'?'work':pg.id;
+ links.forEach(function(l){var on=l.dataset.group===grp;l.classList.toggle('on',on);if(on)l.setAttribute('aria-current','page');else l.removeAttribute('aria-current')});
+ subnav.hidden=grp!=='work';subLinks.forEach(function(l){l.classList.toggle('on',l.getAttribute('href')==='#'+pg.id)});fitNav();
  document.title=(pg.id==='home'?'':ptitle[pg.id]+' · ')+'الكويت بعدسة حسين';
  if(el&&el!==pg&&el.id!=='top'){requestAnimationFrame(function(){el.scrollIntoView({behavior:changed||reduce?'auto':'smooth'})})}
  else if(changed||!h||h==='top'){scrollTo(0,0)}
