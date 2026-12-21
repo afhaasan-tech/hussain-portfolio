@@ -644,6 +644,7 @@ html.review .ty-burst{display:none}
 .hero.cover .btn-gold{background:var(--sand);color:#0b0c0e}
 .hero.cover .eyebrow::before,.hero.cover .eyebrow::after{background:#9fc3ab;border-color:#9fc3ab}
 @media (max-width:520px){.hero.cover h1{font-size:2rem}}
+#dlg .btn-gold{background:var(--sand);color:#0b0c0e}
 html.review .cv-t img{transition:none}
 @media (prefers-reduced-motion:reduce){.cv-t img{transition:none}}
 
@@ -1228,16 +1229,16 @@ function render(){
  S.el=0;S.dur=dur(it);
  $('vCount').textContent=S.dir?((S.i+1)+' / '+S.list.length):(S.list.length>1?(S.i+1)+' من '+S.list.length:'');
  var lab=$('vLabel');lab.textContent='';
- if(S.dir){var bb=document.createElement('b');bb.textContent='المعرض السينمائي';lab.appendChild(bb);if(c)lab.appendChild(document.createTextNode(' · '+c.t))}
+ if(S.dir){var bb=document.createElement('b');bb.textContent='العرض التلقائي';lab.appendChild(bb);if(c)lab.appendChild(document.createTextNode(' · '+c.t))}
  else if(c)lab.textContent=c.t;
  $('vPrev').disabled=S.i===0;$('vNext').disabled=S.i===S.list.length-1;$('vPrev').hidden=$('vNext').hidden=S.list.length<2;
  var cap=$('vCap');cap.hidden=!(it.type==='img'||it.type==='video');
- $('vKick').textContent=it.k||'';$('vTitle').textContent=it.t||'المعرض السينمائي';$('vText').textContent=it.d||'';
+ $('vKick').textContent=it.k||'';$('vTitle').textContent=it.t||'العرض التلقائي';$('vText').textContent=it.d||'';
  if(it.type==='img'){stage.appendChild(imgEl(it.img,it.t))}
  else if(it.type==='video'){videoItem(it)}
  else if(it.type==='intro'){
   var d=document.createElement('div');d.className='card';
-  d.innerHTML=document.querySelector('.brand .logo').outerHTML+'<p class="kicker">المعرض السينمائي</p><p class="big">الكويت <em>بعدسة حسين</em></p><p>حسين عادل حسين الحسن · طالب إعلام، تخصص علاقات عامة</p><p></p><p class="hint">18 عملاً في خمسة فصول. ينتقل العرض تلقائياً، ويعرض كل فيديو حتى نهايته. المسافة للإيقاف، والأسهم للتنقل، وEsc للخروج.</p>';
+  d.innerHTML=document.querySelector('.brand .logo').outerHTML+'<p class="kicker">العرض التلقائي</p><p class="big">الكويت <em>بعدسة حسين</em></p><p>حسين عادل حسين الحسن · طالب إعلام، تخصص علاقات عامة</p><p></p><p class="hint">18 عملاً في خمسة فصول. ينتقل العرض تلقائياً، ويعرض كل فيديو حتى نهايته. المسافة للإيقاف، والأسهم للتنقل، وEsc للخروج.</p>';
   d.children[4].textContent=D.course+' · بإشراف '+D.teacher;
   stage.appendChild(d);
  }else if(it.type==='chapter'){
@@ -1246,11 +1247,11 @@ function render(){
   d2.children[0].textContent=it.c.no;d2.children[1].textContent=it.c.t;d2.children[2].textContent=it.c.d;stage.appendChild(d2);
  }else if(it.type==='outro'){
   var d3=document.createElement('div');d3.className='card';
-  d3.innerHTML=document.querySelector('.brand .logo').outerHTML+'<p class="big">شكراً <em>لمشاهدتكم</em></p><p>حسين عادل حسين الحسن</p><p></p><div class="row"></div>';
+  d3.innerHTML=document.querySelector('.brand .logo').outerHTML+'<p class="big">شفت كل <em>الأعمال</em> 🎬</p><p>18 عملاً من حسين عادل حسين الحسن</p><p></p><div class="row"></div>';
   d3.children[3].textContent=D.course+' · بإشراف '+D.teacher;
   var row=d3.querySelector('.row');
-  row.appendChild(btn('إعادة العرض من البداية','btn btn-gold',function(){go(0);play(true)}));
-  row.appendChild(btn('العودة إلى الموقع','btn btn-ghost',close));
+  row.appendChild(btn('آخر خطوة: كلمة للدكتور 🎓','btn btn-gold',function(){close();location.hash='#thanks'}));
+  row.appendChild(btn('أعد العرض من البداية','btn btn-ghost',function(){go(0);play(true)}));
   stage.appendChild(d3);S.playing=false;
  }
  var bgsrc=it.img?'img/'+it.img+'-s.webp':(it.cover?'img/'+it.cover+'.webp':'');
@@ -1286,7 +1287,7 @@ function guide(it){
  var line=null;
  if(it.type==='intro')line=['مرشد حسين الآلي','أهلاً بك في معرض حسين. سأعرّفك بكل عمل، ويمكنك سؤالي عن تفاصيله من الأزرار أسفل كلامي.'];
  else if(it.type==='chapter')line=['مرشد حسين الآلي','الفصل '+it.c.no+': '+it.c.t+'. '+it.c.d];
- else if(it.type==='outro')line=['مرشد حسين الآلي','انتهت الجولة. شكراً لوقتك.'];
+ else if(it.type==='outro')line=['مرشد حسين الآلي','خلصت الأعمال. باقي كلمة أخيرة للدكتور، اضغط الزر الذهبي.'];
  else if(it.g)line=it.g[0];
  if(!line){gEl.hidden=true;return}
  gEl.hidden=false;type(line[0],line[1]);
