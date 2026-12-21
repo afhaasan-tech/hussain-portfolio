@@ -601,6 +601,62 @@ footer .logo{color:var(--sand)}
 @keyframes tyFall{to{transform:translateY(110vh) rotate(540deg)}}
 @media (prefers-reduced-motion:reduce){.ty-win.on{animation:none}.ty-burst{display:none}}
 html.review .ty-burst{display:none}
+
+/* ---- cover hero (editorial, dark) ---- */
+.hero.cover{background:#0b0c0e;color:#f3efe6;--cg:#4e7a5e}
+.hero.cover::before{background:radial-gradient(50% 45% at 70% 55%,rgba(78,122,94,.18),transparent 70%)}
+.hero.cover .hero-bg{display:none}
+.cv-years{position:absolute;top:calc(var(--hh,4.25rem) + 1.2rem);inset-inline:0;width:var(--wrap);margin-inline:auto;display:flex;align-items:center;gap:1.2rem;font-size:.95rem;letter-spacing:.08em;color:rgba(243,239,230,.8);font-family:system-ui,sans-serif}
+.cv-years i{flex:1;height:1px;background:rgba(243,239,230,.55)}
+.hero.cover .hero-grid{align-items:center;padding-top:calc(var(--hh,4.25rem) + 4rem);padding-bottom:3rem}
+.hero.cover .hero-txt{padding-bottom:0}
+.hero.cover .eyebrow{color:#9fc3ab;letter-spacing:.06em}
+.hero.cover h1{position:relative;isolation:isolate;font-size:clamp(2.3rem,min(5vw,10vh),4.6rem);line-height:1.15;color:#fff;padding-block:.4rem}
+.cv-block{position:absolute;z-index:-1;inset-inline-end:-1.2rem;top:-.4rem;width:42%;height:calc(100% + .8rem);background:var(--cg)}
+.cv-en{display:block;font-family:system-ui,-apple-system,"Segoe UI",sans-serif;font-weight:500;font-size:.42em;letter-spacing:.02em;color:rgba(255,255,255,.88);margin-top:.5rem;direction:ltr;text-align:right}
+.cv-sub{font-family:var(--disp);font-size:clamp(1.3rem,2.4vw,1.8rem);margin:1.2rem 0 .4rem}
+.cv-sub em{font-style:normal;color:var(--sand)}
+.hero.cover .sup{color:rgba(243,239,230,.72);line-height:1.8}
+.hero.cover .sup b{color:#fff}
+.hero.cover .btn-ghost{color:#f3efe6;border-color:rgba(243,239,230,.4)}
+.hero.cover .btn-ghost:hover{border-color:#9fc3ab}
+.hero.cover .cue,.hero.cover .credit{color:rgba(243,239,230,.6)}
+.hero.cover .cue i{border-color:rgba(243,239,230,.6)}
+.hero.cover .hero-art::before,.hero.cover .hero-art::after{display:none}
+.cv-col{position:relative;width:min(100%,540px,70vh);aspect-ratio:5/6;justify-self:center;align-self:center}
+.cv-t{position:absolute;display:block;overflow:hidden;background:#15171b}
+.cv-t img{width:100%;height:100%;object-fit:cover;filter:grayscale(1) contrast(1.08);transition:filter .6s,transform .8s var(--ease)}
+.cv-t:hover img,.cv-t:focus-visible img{filter:none;transform:scale(1.04)}
+.cv-t1{left:30%;top:0;width:36%;height:50%;background:var(--cg)}
+.cv-t1 img{object-fit:contain;object-position:center bottom;filter:none}
+.cv-t2{left:66%;top:16%;width:30%;height:44%}
+.cv-t3{left:30%;top:50%;width:36%;height:50%}
+.cv-g1{position:absolute;left:8%;top:30%;width:22%;height:20%;background:var(--cg)}
+.cv-g2{position:absolute;left:66%;top:60%;width:12%;height:12%;background:var(--cg)}
+.cv-lab{position:absolute;left:71%;top:63%;margin:0;font-family:var(--disp);font-size:clamp(1rem,2.2vw,1.6rem);line-height:1.25;color:#fff}
+.cv-star{position:absolute;left:2%;top:62%;width:26%;color:rgba(243,239,230,.7)}
+@media (max-width:900px){
+ .hero.cover .hero-grid{grid-template-columns:1fr;padding-top:calc(var(--hh,4.25rem) + 3.6rem);gap:2.2rem}
+ .cv-col{width:min(92vw,440px)}
+ .cv-years{font-size:.8rem}
+}
+.hero.cover .sup{background:none;border:0;box-shadow:none;padding:0;margin-top:.6rem}
+.hero.cover .btn-gold{background:var(--sand);color:#0b0c0e}
+.hero.cover .eyebrow::before,.hero.cover .eyebrow::after{background:#9fc3ab;border-color:#9fc3ab}
+html.review .cv-t img{transition:none}
+@media (prefers-reduced-motion:reduce){.cv-t img{transition:none}}
+
+/* ---- simple & clear ---- */
+.fs-l{align-self:center;font-size:.75rem;padding-inline:.5rem .2rem;opacity:.75}
+.quick{display:grid;grid-template-columns:repeat(4,1fr);gap:.6rem;margin-top:1.4rem;max-width:34rem}
+.quick-t{grid-column:1/-1;margin:0;font-size:.9rem;color:rgba(243,239,230,.7)}
+.quick a{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.3rem;min-height:4.6rem;padding:.6rem .4rem;border-radius:1rem;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.18);color:#fff;text-decoration:none;font-weight:600;font-size:.95rem;text-align:center;line-height:1.3;transition:background .2s,border-color .2s}
+.quick a span{font-size:1.5rem;line-height:1}
+.quick a:hover,.quick a:focus-visible{background:rgba(78,122,94,.45);border-color:#9fc3ab}
+@media (max-width:520px){.quick{grid-template-columns:repeat(2,1fr)}}
+.cursor{display:none!important}
+@media (max-width:760px){.rev-btn span{display:inline;font-size:.8rem}.rev-btn{padding:0 .7rem}}
+@media (max-width:520px){.dir-btn span{display:inline;font-size:.8rem}.dir-btn{padding:0 .8rem}.fs-l{display:none}.top .brand span{display:none}.tools{gap:.3rem}.rev-btn svg,.dir-btn svg{display:none}}
 </style>
 </head>
 <body>
@@ -617,12 +673,12 @@ html.review .ty-burst{display:none}
    </ul>
   </nav>
   <div class="tools">
-   <div class="fs" role="group" aria-label="حجم الخط">
+   <div class="fs" role="group" aria-label="حجم الخط"><span class="fs-l" aria-hidden="true">الخط</span>
     <button type="button" id="fsDown"><span aria-hidden="true">أ-</span><span class="sr">تصغير الخط</span></button>
     <button type="button" id="fsUp"><span aria-hidden="true">أ+</span><span class="sr">تكبير الخط</span></button>
    </div>
-   <button type="button" class="rev-btn" id="revB" aria-label="وضع المراجعة الأكاديمية" aria-pressed="false" aria-controls="rev"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 11l3 3 8-8"/><path d="M20 12v7a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V5a1 1 0 0 1 1-1h11"/></svg><span>وضع المراجعة</span></button>
-   <button type="button" class="dir-btn" data-director aria-label="المعرض السينمائي: عرض تلقائي لكل الأعمال"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5l12 7-12 7z"/></svg><span>المعرض السينمائي</span></button>
+   <button type="button" class="rev-btn" id="revB" aria-label="وضع المراجعة الأكاديمية" aria-pressed="false" aria-controls="rev"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 11l3 3 8-8"/><path d="M20 12v7a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V5a1 1 0 0 1 1-1h11"/></svg><span>مراجعة سريعة</span></button>
+   <button type="button" class="dir-btn" data-director aria-label="شغّل عرض تلقائي لكل الأعمال"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5l12 7-12 7z"/></svg><span>عرض تلقائي</span></button>
   </div>
  </div>
  <nav class="subnav" id="subnav" aria-label="مشاريع شنو سويت" hidden>
@@ -655,29 +711,38 @@ html.review .ty-burst{display:none}
 
 <main id="main">
 <div class="page" id="home">
-<section class="hero" id="top" aria-labelledby="h-hero">
+<section class="hero cover" id="top" aria-labelledby="h-hero">
  <div class="hero-bg" aria-hidden="true"></div>
+ <div class="cv-years" aria-hidden="true"><span>2026</span><i></i><span>2027</span></div>
  <div class="hero-grid">
   <div class="hero-txt">
-   <p class="eyebrow">01 · منو أنا · ملف أعمال 2026</p>
-   <h1 id="h-hero">الكويت<br><em>بعدسة حسين</em></h1>
-   <p class="who">حسين عادل الحسن<small>طالب إعلام، تخصص علاقات عامة</small></p>
-   <p class="sup">جامعة الكويت · مقرر مهارات الوسائط الرقمية · بإشراف <b>الدكتور أحمد الشهاب</b></p>
+   <p class="eyebrow">ملف أعمال · Portfolio</p>
+   <h1 id="h-hero"><span class="cv-block" aria-hidden="true"></span>حسين عادل الحسن<span class="cv-en" lang="en">Hussain A. Alhasan · Portfolio</span></h1>
+   <p class="cv-sub">الكويت <em>بعدسة حسين</em></p>
+   <p class="sup">طالب إعلام، تخصص علاقات عامة · جامعة الكويت<br>مقرر مهارات الوسائط الرقمية · بإشراف <b>الدكتور أحمد الشهاب</b></p>
    <div class="ctas">
-    <button type="button" class="btn btn-gold" data-director><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5l12 7-12 7z"/></svg>شاهد المعرض السينمائي</button>
-    <a class="btn btn-ghost" href="#work">شنو سويت</a>
+    <button type="button" class="btn btn-gold" data-director><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5l12 7-12 7z"/></svg>شاهد كل الأعمال تلقائياً</button>
    </div>
+   <nav class="quick" aria-label="اذهب مباشرة إلى قسم">
+    <p class="quick-t">أو اختر القسم مباشرة:</p>
+    <a href="#design"><span aria-hidden="true">🎨</span>التصميم</a>
+    <a href="#photo"><span aria-hidden="true">📷</span>التصوير</a>
+    <a href="#video"><span aria-hidden="true">🎬</span>الفيديو</a>
+    <a href="#ai"><span aria-hidden="true">🤖</span>الذكاء الاصطناعي</a>
+   </nav>
   </div>
-  <div class="hero-art">
-   <span class="word" aria-hidden="true">الكويت</span>
-   <svg class="emblem" viewBox="0 0 100 100" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width=".6"><rect x="18" y="18" width="64" height="64"/><rect x="18" y="18" width="64" height="64" transform="rotate(45 50 50)"/><circle cx="50" cy="50" r="30"/><circle cx="50" cy="50" r="45" stroke-dasharray="1 2.2"/></g></svg>
-   <div class="portrait"><img src="img/hussain-s.webp" srcset="img/hussain-s.webp 560w, img/hussain.webp 1000w" sizes="(max-width:900px) 80vw, 42vw" width="1000" height="1184" alt="صورة حسين عادل الحسن بالزي الكويتي" fetchpriority="high"></div>
-   <span class="light" aria-hidden="true"></span>
-   <p class="sig"><b>18 عملاً</b>في خمسة مجالات إبداعية</p>
+  <div class="hero-art cv-col">
+   <span class="cv-g1" aria-hidden="true"></span>
+   <a class="cv-t cv-t1" href="#about" aria-label="منو أنا"><img src="img/hussain-s.webp" srcset="img/hussain-s.webp 560w, img/hussain.webp 1000w" sizes="(max-width:900px) 34vw, 210px" width="1000" height="1184" alt="صورة حسين عادل الحسن بالزي الكويتي" fetchpriority="high"></a>
+   <a class="cv-t cv-t2" href="#p-opera" aria-label="صورة مركز الشيخ جابر الأحمد الثقافي"><img src="img/p-opera-s.webp" width="405" height="720" alt="" decoding="async"></a>
+   <a class="cv-t cv-t3" href="#p-night" aria-label="صورة حديقة الشهيد ليلاً"><img src="img/p-night-s.webp" width="405" height="720" alt="" decoding="async"></a>
+   <span class="cv-g2" aria-hidden="true"></span>
+   <p class="cv-lab" aria-hidden="true">Kuwait<br>بعدسة حسين</p>
+   <svg class="cv-star" viewBox="0 0 100 100" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width=".7"><rect x="22" y="22" width="56" height="56"/><rect x="22" y="22" width="56" height="56" transform="rotate(45 50 50)"/><circle cx="50" cy="50" r="24"/><circle cx="50" cy="50" r="34"/><circle cx="50" cy="50" r="44" stroke-dasharray="1 2.4"/></g></svg>
   </div>
  </div>
  <a class="cue" href="#about"><i aria-hidden="true"></i>اكتشف الأعمال</a>
- <p class="credit">خلفية الواجهة من تصويري: مركز الشيخ جابر الأحمد الثقافي</p>
+ <p class="credit">الصور في الغلاف من تصويري</p>
 </section>
 
  <div class="curtain">
@@ -1039,8 +1104,8 @@ function heroFx(){tick=false;var y=scrollY,h=innerHeight;if(y>h*1.2)return;var p
 var sb=$('sbar'),st=false;
 function sbFx(){st=false;var m=document.documentElement.scrollHeight-innerHeight;sb.style.transform='scaleX('+(m>0?Math.min(scrollY/m,1):0)+')'}
 addEventListener('scroll',function(){if(!st){st=true;requestAnimationFrame(sbFx)}},{passive:true});
-if(!reduce)addEventListener('scroll',function(){if(!tick){tick=true;requestAnimationFrame(heroFx)}},{passive:true});
-if(!reduce&&matchMedia('(pointer:fine)').matches){document.querySelectorAll('.btn-gold,.dir-btn').forEach(function(b){
+
+if(false){document.querySelectorAll('.btn-gold,.dir-btn').forEach(function(b){
  b.addEventListener('mousemove',function(e){if(root.classList.contains('review'))return;var r=b.getBoundingClientRect();b.style.transform='translate('+((e.clientX-r.left-r.width/2)*.18)+'px,'+((e.clientY-r.top-r.height/2)*.25)+'px)'});
  b.addEventListener('mouseleave',function(){b.style.transform=''})})}
 
@@ -1104,7 +1169,7 @@ var rq=/[?&]review/.test(location.search)||location.hash==='#review';var rs='';t
 if(rq||rs==='1')setRev(true);
 
 /* ---- custom cursor: desktop mouse only ---- */
-if(matchMedia('(pointer:fine)').matches&&!reduce){
+if(false){
  var cu=document.createElement('div');cu.className='cursor';cu.setAttribute('aria-hidden','true');document.body.appendChild(cu);
  var cx=0,cy=0,tx=0,ty=0,cr=0;
  addEventListener('mousemove',function(e){tx=e.clientX;ty=e.clientY;cu.classList.add('on');if(!cr)cr=requestAnimationFrame(mv)},{passive:true});
