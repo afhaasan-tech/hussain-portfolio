@@ -571,6 +571,36 @@ footer .logo{color:var(--sand)}
  .hero-bg,.hero-txt,.hero-art{transform:none!important;opacity:1!important}
 }
 @media print{.top,.cue,#dlg{display:none}.hero{min-height:auto}}
+
+/* ---- closing page ---- */
+#thanks{background:linear-gradient(180deg,#f8f5ef,#efe6d6)}
+.ty{max-width:46rem;margin-inline:auto;text-align:center}
+.ty h2{font-size:clamp(1.9rem,4.4vw,3.1rem);margin:.4rem 0 1rem}
+.ty .lede{font-size:1.12rem;color:var(--mute);margin:0 auto 2rem;max-width:36rem}
+.ty-facts{list-style:none;padding:0;margin:0 0 2.4rem;display:grid;grid-template-columns:repeat(auto-fit,minmax(9.5rem,1fr));gap:.8rem}
+.ty-facts li{background:#fff;border:1px solid var(--line);border-radius:1rem;padding:1rem .8rem;font-size:.95rem}
+.ty-facts b{display:block;font-family:var(--disp);font-size:1.9rem;color:var(--sea);line-height:1.2}
+.ty-q{font-family:var(--disp);font-size:1.3rem;margin:0 0 1rem}
+.ty-opts{display:flex;flex-wrap:wrap;justify-content:center;gap:.7rem}
+.ty-opts button{font:inherit;font-size:1.05rem;min-height:3.2rem;padding:.6rem 1.3rem;border-radius:999px;border:1.5px solid var(--line);background:#fff;color:var(--ink);cursor:pointer;transition:transform .2s,border-color .2s,background .2s}
+.ty-opts button:hover{border-color:var(--sea);transform:translateY(-2px)}
+.ty-opts button[aria-pressed="true"]{border-color:var(--sea);background:var(--sky)}
+.ty-opts .full{background:var(--sand);border-color:var(--sand);font-weight:600}
+.ty-opts .full[aria-pressed="true"]{background:var(--sand);box-shadow:0 0 0 3px var(--sea)}
+.ty-opts .full:hover{background:var(--sand-d,#c4923f)}
+.ty-out{min-height:3.4rem;margin:1.4rem auto 0;font-size:1.12rem;max-width:34rem}
+.ty-win{display:none;margin:1.6rem auto 0;padding:2rem 1.4rem;border-radius:1.4rem;background:var(--ink);color:#f8f5ef;max-width:36rem;position:relative;overflow:hidden}
+.ty-win.on{display:block;animation:tyPop .5s cubic-bezier(.2,1.4,.4,1)}
+.ty-win h3{font-size:clamp(1.5rem,3.4vw,2.1rem);color:var(--sand);margin-bottom:.6rem}
+.ty-win p{margin:.4rem 0}
+.ty-win .ty-sig{font-family:var(--disp);color:var(--sand);margin-top:1rem}
+.ty-note{font-size:.85rem;color:var(--mute);margin-top:2rem}
+.ty-burst{position:fixed;inset:0;pointer-events:none;z-index:90;overflow:hidden}
+.ty-burst i{position:absolute;top:-2rem;font-style:normal;font-size:1.8rem;animation:tyFall 2.6s ease-in forwards}
+@keyframes tyPop{from{transform:scale(.85);opacity:0}to{transform:none;opacity:1}}
+@keyframes tyFall{to{transform:translateY(110vh) rotate(540deg)}}
+@media (prefers-reduced-motion:reduce){.ty-win.on{animation:none}.ty-burst{display:none}}
+html.review .ty-burst{display:none}
 </style>
 </head>
 <body>
@@ -619,7 +649,7 @@ footer .logo{color:var(--sand)}
    <li><a href="#ai"><b>4. الذكاء الاصطناعي</b><span>فيلم «آخر زيارة» (1:31)</span></a></li>
   </ol>
   <details><summary>جميع الأعمال (18)</summary><ul><li><a href="#d-pottery">دورة تدريبية في فن الخزف<span>تصميم</span></a></li><li><a href="#d-barca">ثماني مباريات وثمانية انتصارات<span>تصميم</span></a></li><li><a href="#d-ramadan">تهنئة بشهر رمضان<span>تصميم</span></a></li><li><a href="#p-opera">مركز الشيخ جابر الأحمد الثقافي<span>صورة</span></a></li><li><a href="#p-van">فولكس واجن الكلاسيكية<span>صورة</span></a></li><li><a href="#p-towers">أبراج الكويت<span>صورة</span></a></li><li><a href="#p-tennis">لحظة الإرسال<span>صورة</span></a></li><li><a href="#p-night">حديقة الشهيد ليلاً<span>صورة</span></a></li><li><a href="#bread">رحلة الخبز<span>قصة من 6 صور</span></a></li><li><a href="#v-1">مقابلة مع لاعب فنون قتالية<span>فيديو</span></a></li><li><a href="#v-2">استطلاع رأي<span>فيديو</span></a></li><li><a href="#v-3">B-roll<span>فيديو</span></a></li><li><a href="#ai">آخر زيارة<span>فيلم ذكاء اصطناعي</span></a></li></ul></details>
-  <p class="rev-meta">حسين عادل الحسن · مقرر مهارات الوسائط الرقمية · بإشراف الدكتور أحمد الشهاب</p>
+  <p class="rev-meta"><a href="#thanks">كلمة أخيرة من حسين 🎓</a><br>حسين عادل الحسن · مقرر مهارات الوسائط الرقمية · بإشراف الدكتور أحمد الشهاب</p>
  </div>
 </aside>
 
@@ -903,6 +933,30 @@ footer .logo{color:var(--sand)}
    </div>
   </div>
  </section>
+ <section class="sec page" id="thanks" aria-labelledby="h-thanks">
+  <div class="wrap">
+   <div class="ty rv">
+    <p class="kicker">وصلت لآخر صفحة، دكتور 🎓</p>
+    <h2 id="h-thanks">سؤال أخير قبل لا تكتب الدرجة…</h2>
+    <p class="lede">أدري إنك الحين تفكر بينك وبين نفسك: «كم أعطيه؟» 🤔</p>
+    <p class="ty-q" id="tyQ">خلني أسهّلها عليك، اختر وحدة:</p>
+    <div class="ty-opts" role="group" aria-labelledby="tyQ">
+     <button type="button" data-r="0" aria-pressed="false">عادي 😐</button>
+     <button type="button" data-r="1" aria-pressed="false">زين 🙂</button>
+     <button type="button" data-r="2" aria-pressed="false">ممتاز 😃</button>
+     <button type="button" data-r="3" class="full" aria-pressed="false">الدرجة الكاملة 🏆</button>
+    </div>
+    <p class="ty-out" id="tyOut" aria-live="polite"></p>
+    <div class="ty-win" id="tyWin" tabindex="-1">
+     <h3>شكراً دكتور! 🙏</h3>
+     <p>كنت متأكد إنك بتختار هذا 😄</p>
+     <p>من القلب، شكراً دكتور أحمد الشهاب على هذا الفصل، وعلى وقتك وأنت تشوف أعمالي وحدة وحدة.</p>
+     <p class="ty-sig">حسين عادل الحسن</p>
+    </div>
+    <p class="ty-note">مع كل الاحترام والتقدير، هذي مجرد دعابة خفيفة، والقرار لك طبعاً 🌹</p>
+   </div>
+  </div>
+ </section>
 </main>
 
 <footer>
@@ -994,8 +1048,8 @@ if(!reduce&&matchMedia('(pointer:fine)').matches){document.querySelectorAll('.bt
 var links=[].slice.call(document.querySelectorAll('.nav a'));
 
 /* ---- pages (hash router) ---- */
-var pages=[].slice.call(document.querySelectorAll('.page')),order=['home','work','design','photo','bread','video','ai','journey'];
-var ptitle={home:'منو أنا',journey:'مهاراتي',work:'شنو سويت',design:'التصميم الجرافيكي',photo:'التصوير الفوتوغرافي',bread:'رحلة الخبز',video:'التصوير الفيديوغرافي',ai:'الذكاء الاصطناعي'};
+var pages=[].slice.call(document.querySelectorAll('.page')),order=['home','work','design','photo','bread','video','ai','journey','thanks'];
+var ptitle={home:'منو أنا',journey:'مهاراتي',work:'شنو سويت',design:'التصميم الجرافيكي',photo:'التصوير الفوتوغرافي',bread:'رحلة الخبز',video:'التصوير الفيديوغرافي',ai:'الذكاء الاصطناعي',thanks:'كلمة أخيرة'};
 var workIds=['design','photo','bread','video','ai'],subnav=$('subnav'),subLinks=[].slice.call(subnav.querySelectorAll('a'));
 root.classList.add('paged');
 pages.forEach(function(pg){if(pg.id==='home')return;var k=order.indexOf(pg.id),w=pg.querySelector('.wrap');if(!w)return;
@@ -1004,7 +1058,7 @@ pages.forEach(function(pg){if(pg.id==='home')return;var k=order.indexOf(pg.id),w
  function mk(id,lab,cls){var a=document.createElement('a');a.href=id==='home'?'#top':'#'+id;if(cls)a.className=cls;var sm=document.createElement('small');sm.textContent=lab;var b=document.createElement('b');b.textContent=ptitle[id];a.appendChild(sm);a.appendChild(b);return a}
  if(pg.id==='journey')pv='work';
  if(pv)nav.appendChild(mk(pv,'السابق'));
- if(pg.id==='journey')nav.appendChild(mk('home','العودة إلى','nx'));else nav.appendChild(mk(nx,'التالي','nx'));
+ if(pg.id==='thanks')nav.appendChild(mk('home','العودة إلى','nx'));else nav.appendChild(mk(nx,'التالي','nx'));
  w.appendChild(nav)});
 var curPage=null;
 function route(){
@@ -1283,6 +1337,20 @@ document.querySelectorAll('.zoomable').forEach(function(a){a.addEventListener('c
 document.querySelectorAll('.play-link[data-video]').forEach(function(a){a.addEventListener('click',function(e){if(framed)return;e.preventDefault();open(sets.video,+a.dataset.video,false)})});
 var fa=document.querySelector('[data-ai]');fa.addEventListener('click',function(e){if(framed)return;e.preventDefault();open(sets.ai,0,false)});
 })();
+
+/* ---- closing page: playful grade ---- */
+(function(){var $=function(i){return document.getElementById(i)},root=document.documentElement,reduce=matchMedia('(prefers-reduced-motion: reduce)').matches,out=$('tyOut'),win=$('tyWin');if(!out)return;
+ var msg=['متأكد دكتور؟ 😅 فيلم «آخر زيارة» بروحه أخذ ٤ ساعات… جرّب مرة ثانية','قريب! بس «رحلة الخبز» تستاهل أكثر من «زين» 🥖','حلو! باقي خطوة وحدة بس… 👀'];
+ var bs=[].slice.call(document.querySelectorAll('.ty-opts button'));
+ bs.forEach(function(b){b.addEventListener('click',function(){var r=+b.dataset.r;
+  bs.forEach(function(x){x.setAttribute('aria-pressed',x===b?'true':'false')});
+  if(r<3){win.classList.remove('on');out.textContent=msg[r];return}
+  out.textContent='';win.classList.add('on');win.focus({preventScroll:true});win.scrollIntoView({behavior:reduce?'auto':'smooth',block:'center'});
+  if(reduce||root.classList.contains('review'))return;
+  var bx=document.createElement('div');bx.className='ty-burst';bx.setAttribute('aria-hidden','true');
+  var em=['🎉','🏆','⭐','🎓','✨','💯'];
+  for(var i=0;i<36;i++){var e=document.createElement('i');e.textContent=em[i%em.length];e.style.left=(Math.random()*100)+'%';e.style.animationDelay=(Math.random()*.9)+'s';bx.appendChild(e)}
+  document.body.appendChild(bx);setTimeout(function(){bx.remove()},3800)})})})();
 </script>
 </body>
 </html>
