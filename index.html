@@ -662,6 +662,20 @@ h2[tabindex="-1"]:focus{outline:none}
 @media (max-width:600px){.pager{display:grid;grid-template-columns:1fr 1fr;gap:.6rem}.pager a{min-width:0}.pager .nx{grid-column:2}}
 @media (max-width:760px){.rev-btn span{display:inline;font-size:.8rem}.rev-btn{padding:0 .7rem}}
 @media (max-width:520px){.dir-btn span{display:inline;font-size:.8rem}.dir-btn{padding:0 .8rem}.fs-l{display:none}.top .brand span{display:none}.tools{gap:.3rem}.rev-btn svg,.dir-btn svg{display:none}}
+
+/* ---- videos: simple, calm, consistent ---- */
+#video::before{display:none}
+.posters{max-width:960px;margin-inline:auto}
+.play-link{border-radius:.8rem;border:1px solid rgba(255,255,255,.12);box-shadow:0 18px 40px -24px rgba(0,0,0,.7)}
+.play-link:hover{transform:none;border-color:var(--sand)}
+.poster-img img{filter:saturate(.82) contrast(1.04) brightness(.96)}
+.play-link:hover .poster-img img{transform:none;filter:none}
+.play-link::after{background:linear-gradient(180deg,transparent 60%,rgba(8,12,20,.55))}
+.pbtn{width:3.6rem;height:3.6rem;background:rgba(255,255,255,.9);box-shadow:0 6px 18px rgba(0,0,0,.35)}
+.pbtn svg{width:1.3rem;height:1.3rem}
+.poster{text-align:start}
+.poster h3{font-size:1.15rem}
+.poster .pd{font-size:.92rem;opacity:.85}
 </style>
 </head>
 <body>
@@ -1325,7 +1339,7 @@ function videoItem(it){
  loadYT().then(function(){
   if(S.i!==myI||!dlg.open)return;
   S.player=new YT.Player(holder,{videoId:it.yt,host:'https://www.youtube-nocookie.com',
-   playerVars:{autoplay:1,playsinline:1,rel:0,modestbranding:1},
+   playerVars:{autoplay:1,playsinline:1,rel:0,modestbranding:1,iv_load_policy:3},
    events:{
     onReady:function(e){cover.remove();if(S.playing||!S.dir){try{e.target.playVideo()}catch(x){}}
      setTimeout(function(){if(S.i!==myI||!S.player||!S.player.getPlayerState)return;var ps=S.player.getPlayerState();if(ps!==1&&ps!==3&&ps!==2&&ps!==0){var h=document.createElement('p');h.className='vhint';h.textContent='المتصفح منع التشغيل التلقائي. اضغط زر التشغيل داخل الفيديو، وستكمل الجولة بعد انتهائه.';box.after(h);setTimeout(function(){h.remove()},7000)}},3500)},
@@ -1338,7 +1352,7 @@ function videoItem(it){
  },function(){
   // API blocked: plain embed, wait for the viewer to continue manually
   cover.remove();
-  var f=document.createElement('iframe');f.src='https://www.youtube-nocookie.com/embed/'+it.yt+'?autoplay=1&playsinline=1&rel=0';f.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';f.allowFullscreen=true;f.title=it.t;box.appendChild(f);
+  var f=document.createElement('iframe');f.src='https://www.youtube-nocookie.com/embed/'+it.yt+'?autoplay=1&playsinline=1&rel=0&iv_load_policy=3&modestbranding=1';f.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';f.allowFullscreen=true;f.title=it.t;box.appendChild(f);
   if(S.dir){S.playing=false;setPlayIcon()}
  });
 }
