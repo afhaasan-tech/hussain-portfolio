@@ -1104,7 +1104,7 @@ var $=function(id){return document.getElementById(id)};
 document.addEventListener('error',function(e){
  var t=e.target;if(!t||t.tagName!=='IMG')return;
  var src=t.currentSrc||t.src;
- if(!t.dataset.f&&/\.webp$/.test(src)){t.dataset.f=1;t.removeAttribute('srcset');t.src=src.replace(/\.webp$/,/hussain/.test(src)?'.png':'.jpg');return}
+ if(!t.dataset.f&&/\.webp$/.test(src)){t.dataset.f=1;if(t.parentNode&&t.parentNode.tagName==='PICTURE'){[].slice.call(t.parentNode.querySelectorAll('source')).forEach(function(x){x.remove()})}t.removeAttribute('srcset');t.src=src.replace(/\.webp$/,/hussain/.test(src)?'.png':'.jpg');return}
  if(t.dataset.err)return;t.dataset.err=1;t.classList.add('failed');
  var b=document.createElement('span');b.className='img-fail';b.textContent='تعذّر تحميل الصورة. ';
  var a=document.createElement('a');a.href=src;a.textContent='افتحها مباشرة';b.appendChild(a);t.after(b);
